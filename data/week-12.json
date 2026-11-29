@@ -32,10 +32,10 @@
       "away": "NYG",
       "kickoffISO": "2026-11-29T18:00Z",
       "hasRealTime": true,
-      "status": "in_progress",
+      "status": "final",
       "homeScore": 30,
       "awayScore": 34,
-      "winner": null,
+      "winner": "NYG",
       "tie": false,
       "picks": {
         "Lobos": "NYG",
@@ -48,7 +48,7 @@
         "Giraffes": "NYG"
       },
       "picksRevealed": true,
-      "clockReport": "End of 4th",
+      "clockReport": null,
       "deadline": "2026-11-28T18:00:00.000Z"
     },
     {
@@ -73,7 +73,7 @@
         "Giraffes": "NYJ"
       },
       "picksRevealed": true,
-      "clockReport": "5:34 - 4th",
+      "clockReport": "5:00 - 4th",
       "deadline": "2026-11-28T18:00:00.000Z"
     },
     {
@@ -173,7 +173,7 @@
         "Giraffes": "NE"
       },
       "picksRevealed": true,
-      "clockReport": "14:53 - 1st",
+      "clockReport": "14:16 - 1st",
       "deadline": "2026-11-28T18:00:00.000Z"
     },
     {

@@ -9,7 +9,7 @@
       "hasRealTime": true,
       "status": "in_progress",
       "homeScore": 10,
-      "awayScore": 28,
+      "awayScore": 35,
       "winner": null,
       "tie": false,
       "picks": {
@@ -48,7 +48,7 @@
         "Giraffes": "WAS"
       },
       "picksRevealed": true,
-      "clockReport": "4:07 - 3rd",
+      "clockReport": "2:50 - 3rd",
       "deadline": "2026-11-28T18:00:00.000Z"
     },
     {

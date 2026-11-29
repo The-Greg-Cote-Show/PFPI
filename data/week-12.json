@@ -9,7 +9,7 @@
       "hasRealTime": true,
       "status": "in_progress",
       "homeScore": 9,
-      "awayScore": 0,
+      "awayScore": 3,
       "winner": null,
       "tie": false,
       "picks": {
@@ -23,7 +23,7 @@
         "Giraffes": "CIN"
       },
       "picksRevealed": true,
-      "clockReport": "8:05 - 3rd",
+      "clockReport": "7:57 - 3rd",
       "deadline": "2026-11-28T18:00:00.000Z"
     },
     {
@@ -98,7 +98,7 @@
         "Giraffes": "MIN"
       },
       "picksRevealed": true,
-      "clockReport": "13:10 - 3rd",
+      "clockReport": "12:31 - 3rd",
       "deadline": "2026-11-28T18:00:00.000Z"
     },
     {
@@ -148,7 +148,7 @@
         "Giraffes": "HOU"
       },
       "picksRevealed": true,
-      "clockReport": "Halftime",
+      "clockReport": "15:00 - 3rd",
       "deadline": "2026-11-28T18:00:00.000Z"
     },
     {

@@ -23,7 +23,7 @@
         "Giraffes": "NE"
       },
       "picksRevealed": true,
-      "clockReport": "0:06 - 2nd",
+      "clockReport": "Halftime",
       "deadline": "2026-11-28T18:00:00.000Z"
     },
     {
@@ -48,7 +48,7 @@
         "Giraffes": "WAS"
       },
       "picksRevealed": true,
-      "clockReport": "2:00 - 2nd",
+      "clockReport": "1:53 - 2nd",
       "deadline": "2026-11-28T18:00:00.000Z"
     },
     {
@@ -59,7 +59,7 @@
       "hasRealTime": true,
       "status": "in_progress",
       "homeScore": 3,
-      "awayScore": 7,
+      "awayScore": 14,
       "winner": null,
       "tie": false,
       "picks": {
@@ -73,7 +73,7 @@
         "Giraffes": "SF"
       },
       "picksRevealed": true,
-      "clockReport": "5:12 - 2nd",
+      "clockReport": "4:22 - 2nd",
       "deadline": "2026-11-28T18:00:00.000Z"
     },
     {

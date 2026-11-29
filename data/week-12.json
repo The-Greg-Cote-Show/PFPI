@@ -23,7 +23,7 @@
         "Giraffes": "CIN"
       },
       "picksRevealed": true,
-      "clockReport": "14:24 - 4th",
+      "clockReport": "13:43 - 4th",
       "deadline": "2026-11-28T18:00:00.000Z"
     },
     {
@@ -48,7 +48,7 @@
         "Giraffes": "NYG"
       },
       "picksRevealed": true,
-      "clockReport": "4:04 - 3rd",
+      "clockReport": "3:42 - 3rd",
       "deadline": "2026-11-28T18:00:00.000Z"
     },
     {
@@ -73,7 +73,7 @@
         "Giraffes": "NYJ"
       },
       "picksRevealed": true,
-      "clockReport": "9:55 - 3rd",
+      "clockReport": "9:15 - 3rd",
       "deadline": "2026-11-28T18:00:00.000Z"
     },
     {
@@ -98,7 +98,7 @@
         "Giraffes": "MIN"
       },
       "picksRevealed": true,
-      "clockReport": "1:03 - 3rd",
+      "clockReport": "15:00 - 4th",
       "deadline": "2026-11-28T18:00:00.000Z"
     },
     {
@@ -133,7 +133,7 @@
       "kickoffISO": "2026-11-29T18:00Z",
       "hasRealTime": true,
       "status": "in_progress",
-      "homeScore": 12,
+      "homeScore": 13,
       "awayScore": 20,
       "winner": null,
       "tie": false,

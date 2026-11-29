@@ -7,9 +7,9 @@
       "away": "NO",
       "kickoffISO": "2026-11-29T18:00Z",
       "hasRealTime": true,
-      "status": "scheduled",
-      "homeScore": null,
-      "awayScore": null,
+      "status": "in_progress",
+      "homeScore": 9,
+      "awayScore": 3,
       "winner": null,
       "tie": false,
       "picks": {
@@ -23,7 +23,7 @@
         "Giraffes": "CIN"
       },
       "picksRevealed": true,
-      "clockReport": null,
+      "clockReport": "3:09 - 3rd",
       "deadline": "2026-11-28T18:00:00.000Z"
     },
     {
@@ -32,9 +32,9 @@
       "away": "NYG",
       "kickoffISO": "2026-11-29T18:00Z",
       "hasRealTime": true,
-      "status": "scheduled",
-      "homeScore": null,
-      "awayScore": null,
+      "status": "in_progress",
+      "homeScore": 23,
+      "awayScore": 20,
       "winner": null,
       "tie": false,
       "picks": {
@@ -48,7 +48,7 @@
         "Giraffes": "NYG"
       },
       "picksRevealed": true,
-      "clockReport": null,
+      "clockReport": "8:56 - 3rd",
       "deadline": "2026-11-28T18:00:00.000Z"
     },
     {
@@ -57,9 +57,9 @@
       "away": "NYJ",
       "kickoffISO": "2026-11-29T18:00Z",
       "hasRealTime": true,
-      "status": "scheduled",
-      "homeScore": null,
-      "awayScore": null,
+      "status": "in_progress",
+      "homeScore": 3,
+      "awayScore": 17,
       "winner": null,
       "tie": false,
       "picks": {
@@ -73,7 +73,7 @@
         "Giraffes": "NYJ"
       },
       "picksRevealed": true,
-      "clockReport": null,
+      "clockReport": "Halftime",
       "deadline": "2026-11-28T18:00:00.000Z"
     },
     {
@@ -82,9 +82,9 @@
       "away": "ATL",
       "kickoffISO": "2026-11-29T18:00Z",
       "hasRealTime": true,
-      "status": "scheduled",
-      "homeScore": null,
-      "awayScore": null,
+      "status": "in_progress",
+      "homeScore": 14,
+      "awayScore": 14,
       "winner": null,
       "tie": false,
       "picks": {
@@ -98,7 +98,7 @@
         "Giraffes": "MIN"
       },
       "picksRevealed": true,
-      "clockReport": null,
+      "clockReport": "6:30 - 3rd",
       "deadline": "2026-11-28T18:00:00.000Z"
     },
     {
@@ -107,9 +107,9 @@
       "away": "TEN",
       "kickoffISO": "2026-11-29T18:00Z",
       "hasRealTime": true,
-      "status": "scheduled",
-      "homeScore": null,
-      "awayScore": null,
+      "status": "in_progress",
+      "homeScore": 31,
+      "awayScore": 10,
       "winner": null,
       "tie": false,
       "picks": {
@@ -123,7 +123,7 @@
         "Giraffes": "JAX"
       },
       "picksRevealed": true,
-      "clockReport": null,
+      "clockReport": "11:39 - 3rd",
       "deadline": "2026-11-28T18:00:00.000Z"
     },
     {
@@ -132,9 +132,9 @@
       "away": "BAL",
       "kickoffISO": "2026-11-29T18:00Z",
       "hasRealTime": true,
-      "status": "scheduled",
-      "homeScore": null,
-      "awayScore": null,
+      "status": "in_progress",
+      "homeScore": 6,
+      "awayScore": 20,
       "winner": null,
       "tie": false,
       "picks": {
@@ -148,7 +148,7 @@
         "Giraffes": "HOU"
       },
       "picksRevealed": true,
-      "clockReport": null,
+      "clockReport": "11:00 - 3rd",
       "deadline": "2026-11-28T18:00:00.000Z"
     },
     {

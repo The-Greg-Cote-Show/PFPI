@@ -27,6 +27,31 @@
       "deadline": "2026-11-28T18:00:00.000Z"
     },
     {
+      "id": "2026_12_NYG_IND",
+      "home": "IND",
+      "away": "NYG",
+      "kickoffISO": "2026-11-29T18:00Z",
+      "hasRealTime": true,
+      "status": "in_progress",
+      "homeScore": 7,
+      "awayScore": 3,
+      "winner": null,
+      "tie": false,
+      "picks": {
+        "Lobos": "NYG",
+        "Roughriders": "NYG",
+        "Maniacs": "NYG",
+        "Critters": "IND",
+        "Chickens": "NYG",
+        "Ferraris": "NYG",
+        "Llamas": "NYG",
+        "Giraffes": "NYG"
+      },
+      "picksRevealed": true,
+      "clockReport": "9:00 - 1st",
+      "deadline": "2026-11-28T18:00:00.000Z"
+    },
+    {
       "id": "2026_12_NYJ_MIA",
       "home": "MIA",
       "away": "NYJ",
@@ -48,7 +73,7 @@
         "Giraffes": "NYJ"
       },
       "picksRevealed": true,
-      "clockReport": "10:58 - 1st",
+      "clockReport": "10:42 - 1st",
       "deadline": "2026-11-28T18:00:00.000Z"
     },
     {
@@ -73,7 +98,7 @@
         "Giraffes": "MIN"
       },
       "picksRevealed": true,
-      "clockReport": "8:29 - 1st",
+      "clockReport": "7:27 - 1st",
       "deadline": "2026-11-28T18:00:00.000Z"
     },
     {
@@ -123,32 +148,7 @@
         "Giraffes": "HOU"
       },
       "picksRevealed": true,
-      "clockReport": "11:03 - 1st",
-      "deadline": "2026-11-28T18:00:00.000Z"
-    },
-    {
-      "id": "2026_12_NYG_IND",
-      "home": "IND",
-      "away": "NYG",
-      "kickoffISO": "2026-11-29T18:00Z",
-      "hasRealTime": true,
-      "status": "in_progress",
-      "homeScore": 7,
-      "awayScore": 3,
-      "winner": null,
-      "tie": false,
-      "picks": {
-        "Lobos": "NYG",
-        "Roughriders": "NYG",
-        "Maniacs": "NYG",
-        "Critters": "IND",
-        "Chickens": "NYG",
-        "Ferraris": "NYG",
-        "Llamas": "NYG",
-        "Giraffes": "NYG"
-      },
-      "picksRevealed": true,
-      "clockReport": "9:00 - 1st",
+      "clockReport": "10:27 - 1st",
       "deadline": "2026-11-28T18:00:00.000Z"
     },
     {

@@ -23,7 +23,7 @@
         "Giraffes": "NYJ"
       },
       "picksRevealed": true,
-      "clockReport": "1:45 - 4th",
+      "clockReport": "1:43 - 4th",
       "deadline": "2026-11-28T18:00:00.000Z"
     },
     {
@@ -32,10 +32,10 @@
       "away": "BAL",
       "kickoffISO": "2026-11-29T18:00Z",
       "hasRealTime": true,
-      "status": "in_progress",
+      "status": "final",
       "homeScore": 26,
       "awayScore": 23,
-      "winner": null,
+      "winner": "HOU",
       "tie": false,
       "picks": {
         "Lobos": "HOU",
@@ -48,7 +48,7 @@
         "Giraffes": "HOU"
       },
       "picksRevealed": true,
-      "clockReport": "End of OT",
+      "clockReport": null,
       "deadline": "2026-11-28T18:00:00.000Z"
     },
     {

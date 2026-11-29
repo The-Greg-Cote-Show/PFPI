@@ -23,32 +23,7 @@
         "Giraffes": "CIN"
       },
       "picksRevealed": true,
-      "clockReport": "13:40 - 1st",
-      "deadline": "2026-11-28T18:00:00.000Z"
-    },
-    {
-      "id": "2026_12_NYG_IND",
-      "home": "IND",
-      "away": "NYG",
-      "kickoffISO": "2026-11-29T18:00Z",
-      "hasRealTime": true,
-      "status": "in_progress",
-      "homeScore": 0,
-      "awayScore": 0,
-      "winner": null,
-      "tie": false,
-      "picks": {
-        "Lobos": "NYG",
-        "Roughriders": "NYG",
-        "Maniacs": "NYG",
-        "Critters": "IND",
-        "Chickens": "NYG",
-        "Ferraris": "NYG",
-        "Llamas": "NYG",
-        "Giraffes": "NYG"
-      },
-      "picksRevealed": true,
-      "clockReport": "12:58 - 1st",
+      "clockReport": "12:15 - 1st",
       "deadline": "2026-11-28T18:00:00.000Z"
     },
     {
@@ -98,7 +73,7 @@
         "Giraffes": "MIN"
       },
       "picksRevealed": true,
-      "clockReport": "14:43 - 1st",
+      "clockReport": "13:36 - 1st",
       "deadline": "2026-11-28T18:00:00.000Z"
     },
     {
@@ -123,7 +98,7 @@
         "Giraffes": "JAX"
       },
       "picksRevealed": true,
-      "clockReport": "11:33 - 1st",
+      "clockReport": "11:02 - 1st",
       "deadline": "2026-11-28T18:00:00.000Z"
     },
     {
@@ -148,7 +123,32 @@
         "Giraffes": "HOU"
       },
       "picksRevealed": true,
-      "clockReport": "12:16 - 1st",
+      "clockReport": "11:34 - 1st",
+      "deadline": "2026-11-28T18:00:00.000Z"
+    },
+    {
+      "id": "2026_12_NYG_IND",
+      "home": "IND",
+      "away": "NYG",
+      "kickoffISO": "2026-11-29T18:00Z",
+      "hasRealTime": true,
+      "status": "in_progress",
+      "homeScore": 0,
+      "awayScore": 0,
+      "winner": null,
+      "tie": false,
+      "picks": {
+        "Lobos": "NYG",
+        "Roughriders": "NYG",
+        "Maniacs": "NYG",
+        "Critters": "IND",
+        "Chickens": "NYG",
+        "Ferraris": "NYG",
+        "Llamas": "NYG",
+        "Giraffes": "NYG"
+      },
+      "picksRevealed": true,
+      "clockReport": "12:44 - 1st",
       "deadline": "2026-11-28T18:00:00.000Z"
     },
     {

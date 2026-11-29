@@ -34,7 +34,7 @@
       "hasRealTime": true,
       "status": "in_progress",
       "homeScore": 7,
-      "awayScore": 3,
+      "awayScore": 6,
       "winner": null,
       "tie": false,
       "picks": {
@@ -48,7 +48,7 @@
         "Giraffes": "NYG"
       },
       "picksRevealed": true,
-      "clockReport": "2:00 - 1st",
+      "clockReport": "1:12 - 1st",
       "deadline": "2026-11-28T18:00:00.000Z"
     },
     {
@@ -123,7 +123,7 @@
         "Giraffes": "JAX"
       },
       "picksRevealed": true,
-      "clockReport": "1:42 - 1st",
+      "clockReport": "1:37 - 1st",
       "deadline": "2026-11-28T18:00:00.000Z"
     },
     {
@@ -148,7 +148,7 @@
         "Giraffes": "HOU"
       },
       "picksRevealed": true,
-      "clockReport": "4:54 - 1st",
+      "clockReport": "4:15 - 1st",
       "deadline": "2026-11-28T18:00:00.000Z"
     },
     {

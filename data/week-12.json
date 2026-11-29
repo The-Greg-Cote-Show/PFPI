@@ -48,7 +48,7 @@
         "Giraffes": "NYG"
       },
       "picksRevealed": true,
-      "clockReport": "Halftime",
+      "clockReport": "14:55 - 3rd",
       "deadline": "2026-11-28T18:00:00.000Z"
     },
     {
@@ -73,7 +73,7 @@
         "Giraffes": "NYJ"
       },
       "picksRevealed": true,
-      "clockReport": "0:06 - 2nd",
+      "clockReport": "Halftime",
       "deadline": "2026-11-28T18:00:00.000Z"
     },
     {
@@ -134,7 +134,7 @@
       "hasRealTime": true,
       "status": "in_progress",
       "homeScore": 6,
-      "awayScore": 13,
+      "awayScore": 20,
       "winner": null,
       "tie": false,
       "picks": {
@@ -148,7 +148,7 @@
         "Giraffes": "HOU"
       },
       "picksRevealed": true,
-      "clockReport": "15:00 - 3rd",
+      "clockReport": "14:44 - 3rd",
       "deadline": "2026-11-28T18:00:00.000Z"
     },
     {

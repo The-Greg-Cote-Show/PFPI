@@ -33,7 +33,7 @@
       "kickoffISO": "2026-11-29T18:00Z",
       "hasRealTime": true,
       "status": "in_progress",
-      "homeScore": 23,
+      "homeScore": 26,
       "awayScore": 23,
       "winner": null,
       "tie": false,
@@ -48,7 +48,7 @@
         "Giraffes": "HOU"
       },
       "picksRevealed": true,
-      "clockReport": "4:35 - OT",
+      "clockReport": "End of OT",
       "deadline": "2026-11-28T18:00:00.000Z"
     },
     {

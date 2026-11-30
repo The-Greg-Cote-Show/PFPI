@@ -2,31 +2,6 @@
   "week": 12,
   "games": [
     {
-      "id": "2026_12_LV_CLE",
-      "home": "CLE",
-      "away": "LV",
-      "kickoffISO": "2026-11-30T01:20Z",
-      "hasRealTime": true,
-      "status": "final",
-      "homeScore": 13,
-      "awayScore": 16,
-      "winner": "LV",
-      "tie": false,
-      "picks": {
-        "Lobos": "CLE",
-        "Roughriders": "CLE",
-        "Maniacs": "CLE",
-        "Critters": "CLE",
-        "Chickens": "LV",
-        "Ferraris": "CLE",
-        "Llamas": "CLE",
-        "Giraffes": "CLE"
-      },
-      "picksRevealed": true,
-      "clockReport": null,
-      "deadline": "2026-11-28T18:00:00.000Z"
-    },
-    {
       "id": "2026_12_NO_CIN",
       "home": "CIN",
       "away": "NO",
@@ -246,6 +221,31 @@
         "Ferraris": "SF",
         "Llamas": "SF",
         "Giraffes": "SF"
+      },
+      "picksRevealed": true,
+      "clockReport": null,
+      "deadline": "2026-11-28T18:00:00.000Z"
+    },
+    {
+      "id": "2026_12_LV_CLE",
+      "home": "CLE",
+      "away": "LV",
+      "kickoffISO": "2026-11-30T01:20Z",
+      "hasRealTime": true,
+      "status": "final",
+      "homeScore": 13,
+      "awayScore": 16,
+      "winner": "LV",
+      "tie": false,
+      "picks": {
+        "Lobos": "CLE",
+        "Roughriders": "CLE",
+        "Maniacs": "CLE",
+        "Critters": "CLE",
+        "Chickens": "LV",
+        "Ferraris": "CLE",
+        "Llamas": "CLE",
+        "Giraffes": "CLE"
       },
       "picksRevealed": true,
       "clockReport": null,

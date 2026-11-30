@@ -7,10 +7,10 @@
       "away": "LV",
       "kickoffISO": "2026-11-30T01:20Z",
       "hasRealTime": true,
-      "status": "in_progress",
+      "status": "final",
       "homeScore": 13,
       "awayScore": 16,
-      "winner": null,
+      "winner": "LV",
       "tie": false,
       "picks": {
         "Lobos": "CLE",
@@ -23,7 +23,7 @@
         "Giraffes": "CLE"
       },
       "picksRevealed": true,
-      "clockReport": "0:31 - 4th",
+      "clockReport": null,
       "deadline": "2026-11-28T18:00:00.000Z"
     },
     {

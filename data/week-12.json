@@ -7,10 +7,10 @@
       "away": "WAS",
       "kickoffISO": "2026-11-29T21:25Z",
       "hasRealTime": true,
-      "status": "in_progress",
+      "status": "final",
       "homeScore": 17,
       "awayScore": 27,
-      "winner": null,
+      "winner": "WAS",
       "tie": false,
       "picks": {
         "Lobos": "WAS",
@@ -23,7 +23,7 @@
         "Giraffes": "WAS"
       },
       "picksRevealed": true,
-      "clockReport": "0:35 - 4th",
+      "clockReport": null,
       "deadline": "2026-11-28T18:00:00.000Z"
     },
     {

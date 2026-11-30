@@ -2,31 +2,6 @@
   "week": 12,
   "games": [
     {
-      "id": "2026_12_NE_LAC",
-      "home": "LAC",
-      "away": "NE",
-      "kickoffISO": "2026-11-29T21:05Z",
-      "hasRealTime": true,
-      "status": "final",
-      "homeScore": 10,
-      "awayScore": 35,
-      "winner": "NE",
-      "tie": false,
-      "picks": {
-        "Lobos": "LAC",
-        "Roughriders": "NE",
-        "Maniacs": "LAC",
-        "Critters": "NE",
-        "Chickens": "NE",
-        "Ferraris": "LAC",
-        "Llamas": "NE",
-        "Giraffes": "NE"
-      },
-      "picksRevealed": true,
-      "clockReport": null,
-      "deadline": "2026-11-28T18:00:00.000Z"
-    },
-    {
       "id": "2026_12_WAS_ARI",
       "home": "ARI",
       "away": "WAS",
@@ -221,6 +196,31 @@
         "Ferraris": "HOU",
         "Llamas": "HOU",
         "Giraffes": "HOU"
+      },
+      "picksRevealed": true,
+      "clockReport": null,
+      "deadline": "2026-11-28T18:00:00.000Z"
+    },
+    {
+      "id": "2026_12_NE_LAC",
+      "home": "LAC",
+      "away": "NE",
+      "kickoffISO": "2026-11-29T21:05Z",
+      "hasRealTime": true,
+      "status": "final",
+      "homeScore": 10,
+      "awayScore": 35,
+      "winner": "NE",
+      "tie": false,
+      "picks": {
+        "Lobos": "LAC",
+        "Roughriders": "NE",
+        "Maniacs": "LAC",
+        "Critters": "NE",
+        "Chickens": "NE",
+        "Ferraris": "LAC",
+        "Llamas": "NE",
+        "Giraffes": "NE"
       },
       "picksRevealed": true,
       "clockReport": null,

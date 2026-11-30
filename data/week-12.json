@@ -2,31 +2,6 @@
   "week": 12,
   "games": [
     {
-      "id": "2026_12_WAS_ARI",
-      "home": "ARI",
-      "away": "WAS",
-      "kickoffISO": "2026-11-29T21:25Z",
-      "hasRealTime": true,
-      "status": "final",
-      "homeScore": 17,
-      "awayScore": 27,
-      "winner": "WAS",
-      "tie": false,
-      "picks": {
-        "Lobos": "WAS",
-        "Roughriders": "WAS",
-        "Maniacs": "WAS",
-        "Critters": "ARI",
-        "Chickens": "WAS",
-        "Ferraris": "WAS",
-        "Llamas": "WAS",
-        "Giraffes": "WAS"
-      },
-      "picksRevealed": true,
-      "clockReport": null,
-      "deadline": "2026-11-28T18:00:00.000Z"
-    },
-    {
       "id": "2026_12_SEA_SF",
       "home": "SF",
       "away": "SEA",
@@ -221,6 +196,31 @@
         "Ferraris": "LAC",
         "Llamas": "NE",
         "Giraffes": "NE"
+      },
+      "picksRevealed": true,
+      "clockReport": null,
+      "deadline": "2026-11-28T18:00:00.000Z"
+    },
+    {
+      "id": "2026_12_WAS_ARI",
+      "home": "ARI",
+      "away": "WAS",
+      "kickoffISO": "2026-11-29T21:25Z",
+      "hasRealTime": true,
+      "status": "final",
+      "homeScore": 17,
+      "awayScore": 27,
+      "winner": "WAS",
+      "tie": false,
+      "picks": {
+        "Lobos": "WAS",
+        "Roughriders": "WAS",
+        "Maniacs": "WAS",
+        "Critters": "ARI",
+        "Chickens": "WAS",
+        "Ferraris": "WAS",
+        "Llamas": "WAS",
+        "Giraffes": "WAS"
       },
       "picksRevealed": true,
       "clockReport": null,

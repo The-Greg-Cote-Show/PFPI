@@ -7,10 +7,10 @@
       "away": "NE",
       "kickoffISO": "2026-11-29T21:05Z",
       "hasRealTime": true,
-      "status": "in_progress",
+      "status": "final",
       "homeScore": 10,
       "awayScore": 35,
-      "winner": null,
+      "winner": "NE",
       "tie": false,
       "picks": {
         "Lobos": "LAC",
@@ -23,7 +23,7 @@
         "Giraffes": "NE"
       },
       "picksRevealed": true,
-      "clockReport": "End of 4th",
+      "clockReport": null,
       "deadline": "2026-11-28T18:00:00.000Z"
     },
     {
@@ -73,7 +73,7 @@
         "Giraffes": "SF"
       },
       "picksRevealed": true,
-      "clockReport": "5:43 - 4th",
+      "clockReport": "5:30 - 4th",
       "deadline": "2026-11-28T18:00:00.000Z"
     },
     {

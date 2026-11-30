@@ -9,7 +9,7 @@
       "hasRealTime": true,
       "status": "in_progress",
       "homeScore": 10,
-      "awayScore": 3,
+      "awayScore": 10,
       "winner": null,
       "tie": false,
       "picks": {
@@ -23,7 +23,7 @@
         "Giraffes": "CLE"
       },
       "picksRevealed": true,
-      "clockReport": "14:08 - 3rd",
+      "clockReport": "13:21 - 3rd",
       "deadline": "2026-11-28T18:00:00.000Z"
     },
     {

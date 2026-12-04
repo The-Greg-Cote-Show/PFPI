@@ -9,7 +9,7 @@
       "hasRealTime": true,
       "status": "in_progress",
       "homeScore": 10,
-      "awayScore": 9,
+      "awayScore": 15,
       "winner": null,
       "tie": false,
       "picks": {
@@ -23,7 +23,7 @@
         "Giraffes": "KC"
       },
       "picksRevealed": true,
-      "clockReport": "11:40 - 4th",
+      "clockReport": "10:55 - 4th",
       "deadline": "2026-12-03T23:15:00.000Z"
     },
     {

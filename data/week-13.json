@@ -23,7 +23,7 @@
         "Giraffes": "DEN"
       },
       "picksRevealed": true,
-      "clockReport": "5:59 - 2nd",
+      "clockReport": "4:51 - 2nd",
       "deadline": "2026-12-05T18:00:00.000Z"
     },
     {
@@ -83,7 +83,7 @@
       "kickoffISO": "2026-12-06T21:25Z",
       "hasRealTime": true,
       "status": "in_progress",
-      "homeScore": 13,
+      "homeScore": 14,
       "awayScore": 7,
       "winner": null,
       "tie": false,

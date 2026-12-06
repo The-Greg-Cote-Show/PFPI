@@ -48,7 +48,7 @@
         "Giraffes": "CHI"
       },
       "picksRevealed": true,
-      "clockReport": "5:04 - 4th",
+      "clockReport": "4:59 - 4th",
       "deadline": "2026-12-05T18:00:00.000Z"
     },
     {
@@ -73,7 +73,7 @@
         "Giraffes": "CIN"
       },
       "picksRevealed": true,
-      "clockReport": "7:28 - 4th",
+      "clockReport": "7:13 - 4th",
       "deadline": "2026-12-05T18:00:00.000Z"
     },
     {
@@ -82,10 +82,10 @@
       "away": "WAS",
       "kickoffISO": "2026-12-06T18:00Z",
       "hasRealTime": true,
-      "status": "in_progress",
+      "status": "final",
       "homeScore": 27,
       "awayScore": 20,
-      "winner": null,
+      "winner": "TEN",
       "tie": false,
       "picks": {
         "Lobos": "WAS",
@@ -98,7 +98,7 @@
         "Giraffes": "WAS"
       },
       "picksRevealed": true,
-      "clockReport": "0:38 - 4th",
+      "clockReport": null,
       "deadline": "2026-12-05T18:00:00.000Z"
     },
     {
@@ -123,7 +123,7 @@
         "Giraffes": "GB"
       },
       "picksRevealed": true,
-      "clockReport": "4:10 - 4th",
+      "clockReport": "4:04 - 4th",
       "deadline": "2026-12-05T18:00:00.000Z"
     },
     {
@@ -148,7 +148,7 @@
         "Giraffes": "SF"
       },
       "picksRevealed": true,
-      "clockReport": "3:28 - 4th",
+      "clockReport": "2:56 - 4th",
       "deadline": "2026-12-05T18:00:00.000Z"
     },
     {
@@ -173,7 +173,7 @@
         "Giraffes": "TB"
       },
       "picksRevealed": true,
-      "clockReport": "2:00 - 4th",
+      "clockReport": "1:15 - 4th",
       "deadline": "2026-12-05T18:00:00.000Z"
     },
     {

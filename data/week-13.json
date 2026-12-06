@@ -73,7 +73,7 @@
         "Giraffes": "CIN"
       },
       "picksRevealed": true,
-      "clockReport": "4:05 - 4th",
+      "clockReport": "2:38 - 4th",
       "deadline": "2026-12-05T18:00:00.000Z"
     },
     {
@@ -82,10 +82,10 @@
       "away": "GB",
       "kickoffISO": "2026-12-06T18:00Z",
       "hasRealTime": true,
-      "status": "in_progress",
+      "status": "final",
       "homeScore": 20,
       "awayScore": 33,
-      "winner": null,
+      "winner": "GB",
       "tie": false,
       "picks": {
         "Lobos": "GB",
@@ -98,7 +98,7 @@
         "Giraffes": "GB"
       },
       "picksRevealed": true,
-      "clockReport": "0:07 - 4th",
+      "clockReport": null,
       "deadline": "2026-12-05T18:00:00.000Z"
     },
     {
@@ -208,7 +208,7 @@
       "kickoffISO": "2026-12-06T21:05Z",
       "hasRealTime": true,
       "status": "in_progress",
-      "homeScore": 6,
+      "homeScore": 7,
       "awayScore": 0,
       "winner": null,
       "tie": false,

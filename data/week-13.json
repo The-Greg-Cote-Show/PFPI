@@ -9,7 +9,7 @@
       "hasRealTime": true,
       "status": "in_progress",
       "homeScore": 41,
-      "awayScore": 3,
+      "awayScore": 10,
       "winner": null,
       "tie": false,
       "picks": {
@@ -23,7 +23,7 @@
         "Giraffes": "DEN"
       },
       "picksRevealed": true,
-      "clockReport": "8:04 - 4th",
+      "clockReport": "7:50 - 4th",
       "deadline": "2026-12-05T18:00:00.000Z"
     },
     {
@@ -73,7 +73,7 @@
         "Giraffes": "MIN"
       },
       "picksRevealed": true,
-      "clockReport": "1:55 - 3rd",
+      "clockReport": "0:50 - 3rd",
       "deadline": "2026-12-05T18:00:00.000Z"
     },
     {
@@ -98,7 +98,7 @@
         "Giraffes": "BUF"
       },
       "picksRevealed": true,
-      "clockReport": "1:59 - 3rd",
+      "clockReport": "1:06 - 3rd",
       "deadline": "2026-12-05T18:00:00.000Z"
     },
     {

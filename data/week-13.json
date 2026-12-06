@@ -34,7 +34,7 @@
       "hasRealTime": true,
       "status": "in_progress",
       "homeScore": 0,
-      "awayScore": 6,
+      "awayScore": 9,
       "winner": null,
       "tie": false,
       "picks": {
@@ -48,7 +48,7 @@
         "Giraffes": "CHI"
       },
       "picksRevealed": true,
-      "clockReport": "8:21 - 2nd",
+      "clockReport": "7:38 - 2nd",
       "deadline": "2026-12-05T18:00:00.000Z"
     },
     {
@@ -73,7 +73,7 @@
         "Giraffes": "CIN"
       },
       "picksRevealed": true,
-      "clockReport": "11:33 - 2nd",
+      "clockReport": "10:51 - 2nd",
       "deadline": "2026-12-05T18:00:00.000Z"
     },
     {
@@ -98,7 +98,7 @@
         "Giraffes": "WAS"
       },
       "picksRevealed": true,
-      "clockReport": "10:50 - 2nd",
+      "clockReport": "10:19 - 2nd",
       "deadline": "2026-12-05T18:00:00.000Z"
     },
     {
@@ -148,7 +148,7 @@
         "Giraffes": "SF"
       },
       "picksRevealed": true,
-      "clockReport": "10:08 - 2nd",
+      "clockReport": "9:43 - 2nd",
       "deadline": "2026-12-05T18:00:00.000Z"
     },
     {

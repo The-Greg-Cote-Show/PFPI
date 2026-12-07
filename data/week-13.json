@@ -8,7 +8,7 @@
       "kickoffISO": "2026-12-06T21:05Z",
       "hasRealTime": true,
       "status": "in_progress",
-      "homeScore": 36,
+      "homeScore": 39,
       "awayScore": 38,
       "winner": null,
       "tie": false,
@@ -23,7 +23,7 @@
         "Giraffes": "PHI"
       },
       "picksRevealed": true,
-      "clockReport": "1:16 - 4th",
+      "clockReport": "1:12 - 4th",
       "deadline": "2026-12-05T18:00:00.000Z"
     },
     {
@@ -48,7 +48,7 @@
         "Giraffes": "MIN"
       },
       "picksRevealed": true,
-      "clockReport": "9:14 - 4th",
+      "clockReport": "9:09 - 4th",
       "deadline": "2026-12-05T18:00:00.000Z"
     },
     {
@@ -73,7 +73,7 @@
         "Giraffes": "BUF"
       },
       "picksRevealed": true,
-      "clockReport": "8:41 - 4th",
+      "clockReport": "8:04 - 4th",
       "deadline": "2026-12-05T18:00:00.000Z"
     },
     {

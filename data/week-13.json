@@ -2,6 +2,31 @@
   "week": 13,
   "games": [
     {
+      "id": "2026_13_HOU_PIT",
+      "home": "PIT",
+      "away": "HOU",
+      "kickoffISO": "2026-12-07T01:20Z",
+      "hasRealTime": true,
+      "status": "in_progress",
+      "homeScore": 0,
+      "awayScore": 0,
+      "winner": null,
+      "tie": false,
+      "picks": {
+        "Lobos": "PIT",
+        "Roughriders": "HOU",
+        "Maniacs": "PIT",
+        "Critters": "HOU",
+        "Chickens": "HOU",
+        "Ferraris": "HOU",
+        "Llamas": "PIT",
+        "Giraffes": "HOU"
+      },
+      "picksRevealed": true,
+      "clockReport": "13:38 - 1st",
+      "deadline": "2026-12-05T18:00:00.000Z"
+    },
+    {
       "id": "2026_13_DET_ATL",
       "home": "ATL",
       "away": "DET",
@@ -274,31 +299,6 @@
       },
       "picksRevealed": true,
       "clockReport": null,
-      "deadline": "2026-12-05T18:00:00.000Z"
-    },
-    {
-      "id": "2026_13_HOU_PIT",
-      "home": "PIT",
-      "away": "HOU",
-      "kickoffISO": "2026-12-07T01:20Z",
-      "hasRealTime": true,
-      "status": "in_progress",
-      "homeScore": 0,
-      "awayScore": 0,
-      "winner": null,
-      "tie": false,
-      "picks": {
-        "Lobos": "PIT",
-        "Roughriders": "HOU",
-        "Maniacs": "PIT",
-        "Critters": "HOU",
-        "Chickens": "HOU",
-        "Ferraris": "HOU",
-        "Llamas": "PIT",
-        "Giraffes": "HOU"
-      },
-      "picksRevealed": true,
-      "clockReport": "14:27 - 1st",
       "deadline": "2026-12-05T18:00:00.000Z"
     },
     {

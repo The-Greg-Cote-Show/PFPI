@@ -23,32 +23,7 @@
         "Giraffes": "MIN"
       },
       "picksRevealed": true,
-      "clockReport": "0:38 - 4th",
-      "deadline": "2026-12-05T18:00:00.000Z"
-    },
-    {
-      "id": "2026_13_BUF_NE",
-      "home": "NE",
-      "away": "BUF",
-      "kickoffISO": "2026-12-06T21:25Z",
-      "hasRealTime": true,
-      "status": "final",
-      "homeScore": 26,
-      "awayScore": 24,
-      "winner": "NE",
-      "tie": false,
-      "picks": {
-        "Lobos": "BUF",
-        "Roughriders": "BUF",
-        "Maniacs": "BUF",
-        "Critters": "BUF",
-        "Chickens": "BUF",
-        "Ferraris": "BUF",
-        "Llamas": "BUF",
-        "Giraffes": "BUF"
-      },
-      "picksRevealed": true,
-      "clockReport": null,
+      "clockReport": "End of 4th",
       "deadline": "2026-12-05T18:00:00.000Z"
     },
     {
@@ -271,6 +246,31 @@
         "Ferraris": "ARI",
         "Llamas": "PHI",
         "Giraffes": "PHI"
+      },
+      "picksRevealed": true,
+      "clockReport": null,
+      "deadline": "2026-12-05T18:00:00.000Z"
+    },
+    {
+      "id": "2026_13_BUF_NE",
+      "home": "NE",
+      "away": "BUF",
+      "kickoffISO": "2026-12-06T21:25Z",
+      "hasRealTime": true,
+      "status": "final",
+      "homeScore": 26,
+      "awayScore": 24,
+      "winner": "NE",
+      "tie": false,
+      "picks": {
+        "Lobos": "BUF",
+        "Roughriders": "BUF",
+        "Maniacs": "BUF",
+        "Critters": "BUF",
+        "Chickens": "BUF",
+        "Ferraris": "BUF",
+        "Llamas": "BUF",
+        "Giraffes": "BUF"
       },
       "picksRevealed": true,
       "clockReport": null,

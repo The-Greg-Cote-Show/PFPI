@@ -2,31 +2,6 @@
   "week": 13,
   "games": [
     {
-      "id": "2026_13_PHI_ARI",
-      "home": "ARI",
-      "away": "PHI",
-      "kickoffISO": "2026-12-06T21:05Z",
-      "hasRealTime": true,
-      "status": "final",
-      "homeScore": 39,
-      "awayScore": 38,
-      "winner": "ARI",
-      "tie": false,
-      "picks": {
-        "Lobos": "PHI",
-        "Roughriders": "PHI",
-        "Maniacs": "PHI",
-        "Critters": "PHI",
-        "Chickens": "PHI",
-        "Ferraris": "ARI",
-        "Llamas": "PHI",
-        "Giraffes": "PHI"
-      },
-      "picksRevealed": true,
-      "clockReport": null,
-      "deadline": "2026-12-05T18:00:00.000Z"
-    },
-    {
       "id": "2026_13_CAR_MIN",
       "home": "MIN",
       "away": "CAR",
@@ -48,7 +23,7 @@
         "Giraffes": "MIN"
       },
       "picksRevealed": true,
-      "clockReport": "5:46 - 4th",
+      "clockReport": "4:58 - 4th",
       "deadline": "2026-12-05T18:00:00.000Z"
     },
     {
@@ -73,7 +48,7 @@
         "Giraffes": "BUF"
       },
       "picksRevealed": true,
-      "clockReport": "3:52 - 4th",
+      "clockReport": "3:39 - 4th",
       "deadline": "2026-12-05T18:00:00.000Z"
     },
     {
@@ -271,6 +246,31 @@
         "Ferraris": "DEN",
         "Llamas": "DEN",
         "Giraffes": "DEN"
+      },
+      "picksRevealed": true,
+      "clockReport": null,
+      "deadline": "2026-12-05T18:00:00.000Z"
+    },
+    {
+      "id": "2026_13_PHI_ARI",
+      "home": "ARI",
+      "away": "PHI",
+      "kickoffISO": "2026-12-06T21:05Z",
+      "hasRealTime": true,
+      "status": "final",
+      "homeScore": 39,
+      "awayScore": 38,
+      "winner": "ARI",
+      "tie": false,
+      "picks": {
+        "Lobos": "PHI",
+        "Roughriders": "PHI",
+        "Maniacs": "PHI",
+        "Critters": "PHI",
+        "Chickens": "PHI",
+        "Ferraris": "ARI",
+        "Llamas": "PHI",
+        "Giraffes": "PHI"
       },
       "picksRevealed": true,
       "clockReport": null,

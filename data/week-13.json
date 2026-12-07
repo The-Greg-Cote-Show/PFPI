@@ -282,9 +282,9 @@
       "away": "HOU",
       "kickoffISO": "2026-12-07T01:20Z",
       "hasRealTime": true,
-      "status": "in_progress",
-      "homeScore": 0,
-      "awayScore": 0,
+      "status": "scheduled",
+      "homeScore": null,
+      "awayScore": null,
       "winner": null,
       "tie": false,
       "picks": {
@@ -298,7 +298,7 @@
         "Giraffes": "HOU"
       },
       "picksRevealed": true,
-      "clockReport": "11:05 - 1st",
+      "clockReport": null,
       "deadline": "2026-12-05T18:00:00.000Z"
     },
     {

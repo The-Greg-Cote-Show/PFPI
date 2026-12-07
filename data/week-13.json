@@ -23,7 +23,7 @@
         "Giraffes": "MIN"
       },
       "picksRevealed": true,
-      "clockReport": "2:00 - 4th",
+      "clockReport": "0:38 - 4th",
       "deadline": "2026-12-05T18:00:00.000Z"
     },
     {
@@ -32,10 +32,10 @@
       "away": "BUF",
       "kickoffISO": "2026-12-06T21:25Z",
       "hasRealTime": true,
-      "status": "in_progress",
+      "status": "final",
       "homeScore": 26,
       "awayScore": 24,
-      "winner": null,
+      "winner": "NE",
       "tie": false,
       "picks": {
         "Lobos": "BUF",
@@ -48,7 +48,7 @@
         "Giraffes": "BUF"
       },
       "picksRevealed": true,
-      "clockReport": "0:33 - 4th",
+      "clockReport": null,
       "deadline": "2026-12-05T18:00:00.000Z"
     },
     {

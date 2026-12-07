@@ -7,10 +7,10 @@
       "away": "CAR",
       "kickoffISO": "2026-12-06T21:25Z",
       "hasRealTime": true,
-      "status": "in_progress",
+      "status": "final",
       "homeScore": 30,
       "awayScore": 17,
-      "winner": null,
+      "winner": "MIN",
       "tie": false,
       "picks": {
         "Lobos": "MIN",
@@ -23,7 +23,7 @@
         "Giraffes": "MIN"
       },
       "picksRevealed": true,
-      "clockReport": "End of 4th",
+      "clockReport": null,
       "deadline": "2026-12-05T18:00:00.000Z"
     },
     {

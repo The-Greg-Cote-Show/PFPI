@@ -48,7 +48,7 @@
         "Giraffes": "SF"
       },
       "picksRevealed": true,
-      "clockReport": "0:10 - 2nd",
+      "clockReport": "Halftime",
       "deadline": "2026-12-12T18:00:00.000Z"
     },
     {
@@ -58,7 +58,7 @@
       "kickoffISO": "2026-12-13T21:25Z",
       "hasRealTime": true,
       "status": "in_progress",
-      "homeScore": 10,
+      "homeScore": 16,
       "awayScore": 7,
       "winner": null,
       "tie": false,

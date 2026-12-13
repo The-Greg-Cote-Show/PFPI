@@ -2,31 +2,6 @@
   "week": 14,
   "games": [
     {
-      "id": "2026_14_CHI_MIA",
-      "home": "MIA",
-      "away": "CHI",
-      "kickoffISO": "2026-12-13T18:00Z",
-      "hasRealTime": true,
-      "status": "final",
-      "homeScore": 23,
-      "awayScore": 29,
-      "winner": "CHI",
-      "tie": false,
-      "picks": {
-        "Lobos": "CHI",
-        "Roughriders": "CHI",
-        "Maniacs": "CHI",
-        "Critters": "CHI",
-        "Chickens": "CHI",
-        "Ferraris": "CHI",
-        "Llamas": "CHI",
-        "Giraffes": "CHI"
-      },
-      "picksRevealed": true,
-      "clockReport": null,
-      "deadline": "2026-12-12T18:00:00.000Z"
-    },
-    {
       "id": "2026_14_DEN_NYJ",
       "home": "NYJ",
       "away": "DEN",
@@ -46,31 +21,6 @@
         "Ferraris": "DEN",
         "Llamas": "DEN",
         "Giraffes": "DEN"
-      },
-      "picksRevealed": true,
-      "clockReport": null,
-      "deadline": "2026-12-12T18:00:00.000Z"
-    },
-    {
-      "id": "2026_14_NO_CAR",
-      "home": "CAR",
-      "away": "NO",
-      "kickoffISO": "2026-12-13T18:00Z",
-      "hasRealTime": true,
-      "status": "final",
-      "homeScore": 52,
-      "awayScore": 35,
-      "winner": "CAR",
-      "tie": false,
-      "picks": {
-        "Lobos": "CAR",
-        "Roughriders": "CAR",
-        "Maniacs": "CAR",
-        "Critters": "CAR",
-        "Chickens": "CAR",
-        "Ferraris": "CAR",
-        "Llamas": "CAR",
-        "Giraffes": "CAR"
       },
       "picksRevealed": true,
       "clockReport": null,
@@ -108,7 +58,7 @@
       "kickoffISO": "2026-12-13T21:05Z",
       "hasRealTime": true,
       "status": "in_progress",
-      "homeScore": 0,
+      "homeScore": 3,
       "awayScore": 7,
       "winner": null,
       "tie": false,
@@ -123,7 +73,7 @@
         "Giraffes": "LV"
       },
       "picksRevealed": true,
-      "clockReport": "4:12 - 1st",
+      "clockReport": "3:30 - 1st",
       "deadline": "2026-12-12T18:00:00.000Z"
     },
     {
@@ -202,6 +152,31 @@
       "deadline": "2026-12-12T18:00:00.000Z"
     },
     {
+      "id": "2026_14_CHI_MIA",
+      "home": "MIA",
+      "away": "CHI",
+      "kickoffISO": "2026-12-13T18:00Z",
+      "hasRealTime": true,
+      "status": "final",
+      "homeScore": 23,
+      "awayScore": 29,
+      "winner": "CHI",
+      "tie": false,
+      "picks": {
+        "Lobos": "CHI",
+        "Roughriders": "CHI",
+        "Maniacs": "CHI",
+        "Critters": "CHI",
+        "Chickens": "CHI",
+        "Ferraris": "CHI",
+        "Llamas": "CHI",
+        "Giraffes": "CHI"
+      },
+      "picksRevealed": true,
+      "clockReport": null,
+      "deadline": "2026-12-12T18:00:00.000Z"
+    },
+    {
       "id": "2026_14_IND_PHI",
       "home": "PHI",
       "away": "IND",
@@ -252,14 +227,39 @@
       "deadline": "2026-12-12T18:00:00.000Z"
     },
     {
+      "id": "2026_14_NO_CAR",
+      "home": "CAR",
+      "away": "NO",
+      "kickoffISO": "2026-12-13T18:00Z",
+      "hasRealTime": true,
+      "status": "final",
+      "homeScore": 52,
+      "awayScore": 35,
+      "winner": "CAR",
+      "tie": false,
+      "picks": {
+        "Lobos": "CAR",
+        "Roughriders": "CAR",
+        "Maniacs": "CAR",
+        "Critters": "CAR",
+        "Chickens": "CAR",
+        "Ferraris": "CAR",
+        "Llamas": "CAR",
+        "Giraffes": "CAR"
+      },
+      "picksRevealed": true,
+      "clockReport": null,
+      "deadline": "2026-12-12T18:00:00.000Z"
+    },
+    {
       "id": "2026_14_LA_SF",
       "home": "SF",
       "away": "LA",
       "kickoffISO": "2026-12-13T21:25Z",
       "hasRealTime": true,
-      "status": "scheduled",
-      "homeScore": null,
-      "awayScore": null,
+      "status": "in_progress",
+      "homeScore": 0,
+      "awayScore": 0,
       "winner": null,
       "tie": false,
       "picks": {
@@ -273,7 +273,7 @@
         "Giraffes": "SF"
       },
       "picksRevealed": true,
-      "clockReport": null,
+      "clockReport": "15:00 - 1st",
       "deadline": "2026-12-12T18:00:00.000Z"
     },
     {
@@ -282,9 +282,9 @@
       "away": "NYG",
       "kickoffISO": "2026-12-13T21:25Z",
       "hasRealTime": true,
-      "status": "scheduled",
-      "homeScore": null,
-      "awayScore": null,
+      "status": "in_progress",
+      "homeScore": 0,
+      "awayScore": 0,
       "winner": null,
       "tie": false,
       "picks": {
@@ -298,7 +298,7 @@
         "Giraffes": "NYG"
       },
       "picksRevealed": true,
-      "clockReport": null,
+      "clockReport": "15:00 - 1st",
       "deadline": "2026-12-12T18:00:00.000Z"
     },
     {

@@ -48,7 +48,7 @@
         "Giraffes": "CLE"
       },
       "picksRevealed": true,
-      "clockReport": "4:25 - 4th",
+      "clockReport": "4:16 - 4th",
       "deadline": "2026-12-12T18:00:00.000Z"
     },
     {
@@ -208,7 +208,7 @@
       "kickoffISO": "2026-12-13T18:00Z",
       "hasRealTime": true,
       "status": "in_progress",
-      "homeScore": 29,
+      "homeScore": 30,
       "awayScore": 21,
       "winner": null,
       "tie": false,

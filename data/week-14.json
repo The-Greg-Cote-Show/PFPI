@@ -57,10 +57,10 @@
       "away": "TEN",
       "kickoffISO": "2026-12-13T18:00Z",
       "hasRealTime": true,
-      "status": "in_progress",
+      "status": "final",
       "homeScore": 31,
       "awayScore": 24,
-      "winner": null,
+      "winner": "DET",
       "tie": false,
       "picks": {
         "Lobos": "DET",
@@ -73,7 +73,7 @@
         "Giraffes": "DET"
       },
       "picksRevealed": true,
-      "clockReport": "0:22 - 4th",
+      "clockReport": null,
       "deadline": "2026-12-12T18:00:00.000Z"
     },
     {
@@ -148,7 +148,7 @@
         "Giraffes": "WAS"
       },
       "picksRevealed": true,
-      "clockReport": "7:44 - OT",
+      "clockReport": "7:07 - OT",
       "deadline": "2026-12-12T18:00:00.000Z"
     },
     {
@@ -173,7 +173,7 @@
         "Giraffes": "CAR"
       },
       "picksRevealed": true,
-      "clockReport": "4:07 - 4th",
+      "clockReport": "3:12 - 4th",
       "deadline": "2026-12-12T18:00:00.000Z"
     },
     {
@@ -198,7 +198,7 @@
         "Giraffes": "BAL"
       },
       "picksRevealed": true,
-      "clockReport": "4:31 - 4th",
+      "clockReport": "4:26 - 4th",
       "deadline": "2026-12-12T18:00:00.000Z"
     },
     {

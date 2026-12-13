@@ -48,7 +48,7 @@
         "Giraffes": "CLE"
       },
       "picksRevealed": true,
-      "clockReport": "0:45 - 2nd",
+      "clockReport": "0:37 - 2nd",
       "deadline": "2026-12-12T18:00:00.000Z"
     },
     {
@@ -73,7 +73,7 @@
         "Giraffes": "DET"
       },
       "picksRevealed": true,
-      "clockReport": "7:13 - 2nd",
+      "clockReport": "6:33 - 2nd",
       "deadline": "2026-12-12T18:00:00.000Z"
     },
     {
@@ -109,7 +109,7 @@
       "hasRealTime": true,
       "status": "in_progress",
       "homeScore": 9,
-      "awayScore": 7,
+      "awayScore": 10,
       "winner": null,
       "tie": false,
       "picks": {
@@ -123,7 +123,7 @@
         "Giraffes": "DEN"
       },
       "picksRevealed": true,
-      "clockReport": "4:36 - 2nd",
+      "clockReport": "4:32 - 2nd",
       "deadline": "2026-12-12T18:00:00.000Z"
     },
     {
@@ -183,7 +183,7 @@
       "kickoffISO": "2026-12-13T18:00Z",
       "hasRealTime": true,
       "status": "in_progress",
-      "homeScore": 27,
+      "homeScore": 28,
       "awayScore": 14,
       "winner": null,
       "tie": false,
@@ -223,7 +223,7 @@
         "Giraffes": "BAL"
       },
       "picksRevealed": true,
-      "clockReport": "4:39 - 2nd",
+      "clockReport": "4:05 - 2nd",
       "deadline": "2026-12-12T18:00:00.000Z"
     },
     {

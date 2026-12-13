@@ -184,7 +184,7 @@
       "hasRealTime": true,
       "status": "in_progress",
       "homeScore": 28,
-      "awayScore": 14,
+      "awayScore": 21,
       "winner": null,
       "tie": false,
       "picks": {
@@ -198,7 +198,7 @@
         "Giraffes": "CAR"
       },
       "picksRevealed": true,
-      "clockReport": "0:17 - 2nd",
+      "clockReport": "0:13 - 2nd",
       "deadline": "2026-12-12T18:00:00.000Z"
     },
     {

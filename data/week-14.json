@@ -23,7 +23,7 @@
         "Giraffes": "LV"
       },
       "picksRevealed": true,
-      "clockReport": "11:41 - 2nd",
+      "clockReport": "11:34 - 2nd",
       "deadline": "2026-12-12T18:00:00.000Z"
     },
     {
@@ -48,7 +48,7 @@
         "Giraffes": "SF"
       },
       "picksRevealed": true,
-      "clockReport": "4:15 - 1st",
+      "clockReport": "4:09 - 1st",
       "deadline": "2026-12-12T18:00:00.000Z"
     },
     {
@@ -59,7 +59,7 @@
       "hasRealTime": true,
       "status": "in_progress",
       "homeScore": 7,
-      "awayScore": 0,
+      "awayScore": 7,
       "winner": null,
       "tie": false,
       "picks": {
@@ -73,7 +73,7 @@
         "Giraffes": "NYG"
       },
       "picksRevealed": true,
-      "clockReport": "1:45 - 1st",
+      "clockReport": "1:36 - 1st",
       "deadline": "2026-12-12T18:00:00.000Z"
     },
     {

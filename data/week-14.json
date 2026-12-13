@@ -2,31 +2,6 @@
   "week": 14,
   "games": [
     {
-      "id": "2026_14_MIN_NE",
-      "home": "NE",
-      "away": "MIN",
-      "kickoffISO": "2026-12-11T01:15Z",
-      "hasRealTime": true,
-      "status": "final",
-      "homeScore": 9,
-      "awayScore": 10,
-      "winner": "MIN",
-      "tie": false,
-      "picks": {
-        "Lobos": "MIN",
-        "Roughriders": "NE",
-        "Maniacs": "MIN",
-        "Critters": "MIN",
-        "Chickens": "MIN",
-        "Ferraris": "MIN",
-        "Llamas": "MIN",
-        "Giraffes": "MIN"
-      },
-      "picksRevealed": true,
-      "clockReport": null,
-      "deadline": "2026-12-10T23:15:00.000Z"
-    },
-    {
       "id": "2026_14_KC_CIN",
       "home": "CIN",
       "away": "KC",
@@ -350,6 +325,31 @@
       "picksRevealed": true,
       "clockReport": null,
       "deadline": "2026-12-12T18:00:00.000Z"
+    },
+    {
+      "id": "2026_14_MIN_NE",
+      "home": "NE",
+      "away": "MIN",
+      "kickoffISO": "2026-12-11T01:15Z",
+      "hasRealTime": true,
+      "status": "final",
+      "homeScore": 9,
+      "awayScore": 10,
+      "winner": "MIN",
+      "tie": false,
+      "picks": {
+        "Lobos": "MIN",
+        "Roughriders": "NE",
+        "Maniacs": "MIN",
+        "Critters": "MIN",
+        "Chickens": "MIN",
+        "Ferraris": "MIN",
+        "Llamas": "MIN",
+        "Giraffes": "MIN"
+      },
+      "picksRevealed": true,
+      "clockReport": null,
+      "deadline": "2026-12-10T23:15:00.000Z"
     },
     {
       "id": "2026_14_PIT_JAX",

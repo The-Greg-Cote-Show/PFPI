@@ -48,7 +48,7 @@
         "Giraffes": "CLE"
       },
       "picksRevealed": true,
-      "clockReport": "1:57 - 4th",
+      "clockReport": "1:45 - 4th",
       "deadline": "2026-12-12T18:00:00.000Z"
     },
     {
@@ -73,7 +73,7 @@
         "Giraffes": "DET"
       },
       "picksRevealed": true,
-      "clockReport": "3:53 - 4th",
+      "clockReport": "3:31 - 4th",
       "deadline": "2026-12-12T18:00:00.000Z"
     },
     {
@@ -98,7 +98,7 @@
         "Giraffes": "CHI"
       },
       "picksRevealed": true,
-      "clockReport": "4:46 - 4th",
+      "clockReport": "4:05 - 4th",
       "deadline": "2026-12-12T18:00:00.000Z"
     },
     {
@@ -123,7 +123,7 @@
         "Giraffes": "DEN"
       },
       "picksRevealed": true,
-      "clockReport": "7:03 - 4th",
+      "clockReport": "6:27 - 4th",
       "deadline": "2026-12-12T18:00:00.000Z"
     },
     {
@@ -132,10 +132,10 @@
       "away": "IND",
       "kickoffISO": "2026-12-13T18:00Z",
       "hasRealTime": true,
-      "status": "in_progress",
+      "status": "final",
       "homeScore": 0,
       "awayScore": 27,
-      "winner": null,
+      "winner": "IND",
       "tie": false,
       "picks": {
         "Lobos": "PHI",
@@ -148,7 +148,7 @@
         "Giraffes": "PHI"
       },
       "picksRevealed": true,
-      "clockReport": "End of 4th",
+      "clockReport": null,
       "deadline": "2026-12-12T18:00:00.000Z"
     },
     {
@@ -173,7 +173,7 @@
         "Giraffes": "WAS"
       },
       "picksRevealed": true,
-      "clockReport": "1:27 - 4th",
+      "clockReport": "0:58 - 4th",
       "deadline": "2026-12-12T18:00:00.000Z"
     },
     {
@@ -198,7 +198,7 @@
         "Giraffes": "CAR"
       },
       "picksRevealed": true,
-      "clockReport": "7:27 - 4th",
+      "clockReport": "6:46 - 4th",
       "deadline": "2026-12-12T18:00:00.000Z"
     },
     {
@@ -223,7 +223,7 @@
         "Giraffes": "BAL"
       },
       "picksRevealed": true,
-      "clockReport": "8:18 - 4th",
+      "clockReport": "8:15 - 4th",
       "deadline": "2026-12-12T18:00:00.000Z"
     },
     {

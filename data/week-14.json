@@ -2,15 +2,40 @@
   "week": 14,
   "games": [
     {
+      "id": "2026_14_CHI_MIA",
+      "home": "MIA",
+      "away": "CHI",
+      "kickoffISO": "2026-12-13T18:00Z",
+      "hasRealTime": true,
+      "status": "final",
+      "homeScore": 23,
+      "awayScore": 29,
+      "winner": "CHI",
+      "tie": false,
+      "picks": {
+        "Lobos": "CHI",
+        "Roughriders": "CHI",
+        "Maniacs": "CHI",
+        "Critters": "CHI",
+        "Chickens": "CHI",
+        "Ferraris": "CHI",
+        "Llamas": "CHI",
+        "Giraffes": "CHI"
+      },
+      "picksRevealed": true,
+      "clockReport": null,
+      "deadline": "2026-12-12T18:00:00.000Z"
+    },
+    {
       "id": "2026_14_DEN_NYJ",
       "home": "NYJ",
       "away": "DEN",
       "kickoffISO": "2026-12-13T18:00Z",
       "hasRealTime": true,
-      "status": "in_progress",
+      "status": "final",
       "homeScore": 22,
-      "awayScore": 21,
-      "winner": null,
+      "awayScore": 24,
+      "winner": "DEN",
       "tie": false,
       "picks": {
         "Lobos": "DEN",
@@ -23,7 +48,32 @@
         "Giraffes": "DEN"
       },
       "picksRevealed": true,
-      "clockReport": "0:03 - 4th",
+      "clockReport": null,
+      "deadline": "2026-12-12T18:00:00.000Z"
+    },
+    {
+      "id": "2026_14_NO_CAR",
+      "home": "CAR",
+      "away": "NO",
+      "kickoffISO": "2026-12-13T18:00Z",
+      "hasRealTime": true,
+      "status": "final",
+      "homeScore": 52,
+      "awayScore": 35,
+      "winner": "CAR",
+      "tie": false,
+      "picks": {
+        "Lobos": "CAR",
+        "Roughriders": "CAR",
+        "Maniacs": "CAR",
+        "Critters": "CAR",
+        "Chickens": "CAR",
+        "Ferraris": "CAR",
+        "Llamas": "CAR",
+        "Giraffes": "CAR"
+      },
+      "picksRevealed": true,
+      "clockReport": null,
       "deadline": "2026-12-12T18:00:00.000Z"
     },
     {
@@ -32,10 +82,10 @@
       "away": "TB",
       "kickoffISO": "2026-12-13T18:00Z",
       "hasRealTime": true,
-      "status": "in_progress",
+      "status": "final",
       "homeScore": 32,
-      "awayScore": 27,
-      "winner": null,
+      "awayScore": 33,
+      "winner": "TB",
       "tie": false,
       "picks": {
         "Lobos": "BAL",
@@ -48,7 +98,7 @@
         "Giraffes": "BAL"
       },
       "picksRevealed": true,
-      "clockReport": "0:07 - 4th",
+      "clockReport": null,
       "deadline": "2026-12-12T18:00:00.000Z"
     },
     {
@@ -73,7 +123,7 @@
         "Giraffes": "LV"
       },
       "picksRevealed": true,
-      "clockReport": "4:53 - 1st",
+      "clockReport": "4:15 - 1st",
       "deadline": "2026-12-12T18:00:00.000Z"
     },
     {
@@ -152,31 +202,6 @@
       "deadline": "2026-12-12T18:00:00.000Z"
     },
     {
-      "id": "2026_14_CHI_MIA",
-      "home": "MIA",
-      "away": "CHI",
-      "kickoffISO": "2026-12-13T18:00Z",
-      "hasRealTime": true,
-      "status": "final",
-      "homeScore": 23,
-      "awayScore": 29,
-      "winner": "CHI",
-      "tie": false,
-      "picks": {
-        "Lobos": "CHI",
-        "Roughriders": "CHI",
-        "Maniacs": "CHI",
-        "Critters": "CHI",
-        "Chickens": "CHI",
-        "Ferraris": "CHI",
-        "Llamas": "CHI",
-        "Giraffes": "CHI"
-      },
-      "picksRevealed": true,
-      "clockReport": null,
-      "deadline": "2026-12-12T18:00:00.000Z"
-    },
-    {
       "id": "2026_14_IND_PHI",
       "home": "PHI",
       "away": "IND",
@@ -221,31 +246,6 @@
         "Ferraris": "WAS",
         "Llamas": "WAS",
         "Giraffes": "WAS"
-      },
-      "picksRevealed": true,
-      "clockReport": null,
-      "deadline": "2026-12-12T18:00:00.000Z"
-    },
-    {
-      "id": "2026_14_NO_CAR",
-      "home": "CAR",
-      "away": "NO",
-      "kickoffISO": "2026-12-13T18:00Z",
-      "hasRealTime": true,
-      "status": "final",
-      "homeScore": 52,
-      "awayScore": 35,
-      "winner": "CAR",
-      "tie": false,
-      "picks": {
-        "Lobos": "CAR",
-        "Roughriders": "CAR",
-        "Maniacs": "CAR",
-        "Critters": "CAR",
-        "Chickens": "CAR",
-        "Ferraris": "CAR",
-        "Llamas": "CAR",
-        "Giraffes": "CAR"
       },
       "picksRevealed": true,
       "clockReport": null,

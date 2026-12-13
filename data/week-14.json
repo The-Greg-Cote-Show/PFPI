@@ -23,7 +23,7 @@
         "Giraffes": "KC"
       },
       "picksRevealed": true,
-      "clockReport": "0:43 - 2nd",
+      "clockReport": "0:22 - 2nd",
       "deadline": "2026-12-12T18:00:00.000Z"
     },
     {
@@ -148,7 +148,7 @@
         "Giraffes": "PHI"
       },
       "picksRevealed": true,
-      "clockReport": "0:32 - 2nd",
+      "clockReport": "0:24 - 2nd",
       "deadline": "2026-12-12T18:00:00.000Z"
     },
     {
@@ -198,7 +198,7 @@
         "Giraffes": "CAR"
       },
       "picksRevealed": true,
-      "clockReport": "2:58 - 2nd",
+      "clockReport": "2:00 - 2nd",
       "deadline": "2026-12-12T18:00:00.000Z"
     },
     {
@@ -209,7 +209,7 @@
       "hasRealTime": true,
       "status": "in_progress",
       "homeScore": 16,
-      "awayScore": 7,
+      "awayScore": 14,
       "winner": null,
       "tie": false,
       "picks": {
@@ -223,7 +223,7 @@
         "Giraffes": "BAL"
       },
       "picksRevealed": true,
-      "clockReport": "0:20 - 2nd",
+      "clockReport": "0:13 - 2nd",
       "deadline": "2026-12-12T18:00:00.000Z"
     },
     {

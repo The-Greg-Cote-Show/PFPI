@@ -2,6 +2,31 @@
   "week": 14,
   "games": [
     {
+      "id": "2026_14_LA_SF",
+      "home": "SF",
+      "away": "LA",
+      "kickoffISO": "2026-12-13T21:25Z",
+      "hasRealTime": true,
+      "status": "final",
+      "homeScore": 27,
+      "awayScore": 12,
+      "winner": "SF",
+      "tie": false,
+      "picks": {
+        "Lobos": "SF",
+        "Roughriders": "SF",
+        "Maniacs": "SF",
+        "Critters": "SF",
+        "Chickens": "SF",
+        "Ferraris": "SF",
+        "Llamas": "SF",
+        "Giraffes": "SF"
+      },
+      "picksRevealed": true,
+      "clockReport": null,
+      "deadline": "2026-12-12T18:00:00.000Z"
+    },
+    {
       "id": "2026_14_NYG_SEA",
       "home": "SEA",
       "away": "NYG",
@@ -23,7 +48,7 @@
         "Giraffes": "NYG"
       },
       "picksRevealed": true,
-      "clockReport": "2:00 - 4th",
+      "clockReport": "1:24 - 4th",
       "deadline": "2026-12-12T18:00:00.000Z"
     },
     {
@@ -271,31 +296,6 @@
         "Ferraris": "LV",
         "Llamas": "LAC",
         "Giraffes": "LV"
-      },
-      "picksRevealed": true,
-      "clockReport": null,
-      "deadline": "2026-12-12T18:00:00.000Z"
-    },
-    {
-      "id": "2026_14_LA_SF",
-      "home": "SF",
-      "away": "LA",
-      "kickoffISO": "2026-12-13T21:25Z",
-      "hasRealTime": true,
-      "status": "final",
-      "homeScore": 27,
-      "awayScore": 12,
-      "winner": "SF",
-      "tie": false,
-      "picks": {
-        "Lobos": "SF",
-        "Roughriders": "SF",
-        "Maniacs": "SF",
-        "Critters": "SF",
-        "Chickens": "SF",
-        "Ferraris": "SF",
-        "Llamas": "SF",
-        "Giraffes": "SF"
       },
       "picksRevealed": true,
       "clockReport": null,

@@ -2,31 +2,6 @@
   "week": 14,
   "games": [
     {
-      "id": "2026_14_LAC_LV",
-      "home": "LV",
-      "away": "LAC",
-      "kickoffISO": "2026-12-13T21:05Z",
-      "hasRealTime": true,
-      "status": "final",
-      "homeScore": 18,
-      "awayScore": 41,
-      "winner": "LAC",
-      "tie": false,
-      "picks": {
-        "Lobos": "LAC",
-        "Roughriders": "LV",
-        "Maniacs": "LAC",
-        "Critters": "LAC",
-        "Chickens": "LAC",
-        "Ferraris": "LV",
-        "Llamas": "LAC",
-        "Giraffes": "LV"
-      },
-      "picksRevealed": true,
-      "clockReport": null,
-      "deadline": "2026-12-12T18:00:00.000Z"
-    },
-    {
       "id": "2026_14_LA_SF",
       "home": "SF",
       "away": "LA",
@@ -48,7 +23,7 @@
         "Giraffes": "SF"
       },
       "picksRevealed": true,
-      "clockReport": "1:28 - 4th",
+      "clockReport": "0:58 - 4th",
       "deadline": "2026-12-12T18:00:00.000Z"
     },
     {
@@ -296,6 +271,31 @@
         "Ferraris": "BAL",
         "Llamas": "TB",
         "Giraffes": "BAL"
+      },
+      "picksRevealed": true,
+      "clockReport": null,
+      "deadline": "2026-12-12T18:00:00.000Z"
+    },
+    {
+      "id": "2026_14_LAC_LV",
+      "home": "LV",
+      "away": "LAC",
+      "kickoffISO": "2026-12-13T21:05Z",
+      "hasRealTime": true,
+      "status": "final",
+      "homeScore": 18,
+      "awayScore": 41,
+      "winner": "LAC",
+      "tie": false,
+      "picks": {
+        "Lobos": "LAC",
+        "Roughriders": "LV",
+        "Maniacs": "LAC",
+        "Critters": "LAC",
+        "Chickens": "LAC",
+        "Ferraris": "LV",
+        "Llamas": "LAC",
+        "Giraffes": "LV"
       },
       "picksRevealed": true,
       "clockReport": null,

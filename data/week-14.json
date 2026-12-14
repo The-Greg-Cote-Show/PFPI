@@ -7,10 +7,10 @@
       "away": "LA",
       "kickoffISO": "2026-12-13T21:25Z",
       "hasRealTime": true,
-      "status": "in_progress",
+      "status": "final",
       "homeScore": 27,
       "awayScore": 12,
-      "winner": null,
+      "winner": "SF",
       "tie": false,
       "picks": {
         "Lobos": "SF",
@@ -23,7 +23,7 @@
         "Giraffes": "SF"
       },
       "picksRevealed": true,
-      "clockReport": "0:13 - 4th",
+      "clockReport": null,
       "deadline": "2026-12-12T18:00:00.000Z"
     },
     {
@@ -48,7 +48,7 @@
         "Giraffes": "NYG"
       },
       "picksRevealed": true,
-      "clockReport": "5:27 - 4th",
+      "clockReport": "4:01 - 4th",
       "deadline": "2026-12-12T18:00:00.000Z"
     },
     {

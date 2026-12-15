@@ -2,31 +2,6 @@
   "week": 14,
   "games": [
     {
-      "id": "2026_14_PIT_JAX",
-      "home": "JAX",
-      "away": "PIT",
-      "kickoffISO": "2026-12-15T01:15Z",
-      "hasRealTime": true,
-      "status": "final",
-      "homeScore": 27,
-      "awayScore": 9,
-      "winner": "JAX",
-      "tie": false,
-      "picks": {
-        "Lobos": "JAX",
-        "Roughriders": "JAX",
-        "Maniacs": "JAX",
-        "Critters": "PIT",
-        "Chickens": "JAX",
-        "Ferraris": "JAX",
-        "Llamas": "JAX",
-        "Giraffes": "JAX"
-      },
-      "picksRevealed": true,
-      "clockReport": null,
-      "deadline": "2026-12-12T18:00:00.000Z"
-    },
-    {
       "id": "2026_14_MIN_NE",
       "home": "NE",
       "away": "MIN",
@@ -371,6 +346,31 @@
         "Ferraris": "BUF",
         "Llamas": "BUF",
         "Giraffes": "BUF"
+      },
+      "picksRevealed": true,
+      "clockReport": null,
+      "deadline": "2026-12-12T18:00:00.000Z"
+    },
+    {
+      "id": "2026_14_PIT_JAX",
+      "home": "JAX",
+      "away": "PIT",
+      "kickoffISO": "2026-12-15T01:15Z",
+      "hasRealTime": true,
+      "status": "final",
+      "homeScore": 27,
+      "awayScore": 9,
+      "winner": "JAX",
+      "tie": false,
+      "picks": {
+        "Lobos": "JAX",
+        "Roughriders": "JAX",
+        "Maniacs": "JAX",
+        "Critters": "PIT",
+        "Chickens": "JAX",
+        "Ferraris": "JAX",
+        "Llamas": "JAX",
+        "Giraffes": "JAX"
       },
       "picksRevealed": true,
       "clockReport": null,

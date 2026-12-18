@@ -9,7 +9,7 @@
       "hasRealTime": true,
       "status": "in_progress",
       "homeScore": 7,
-      "awayScore": 21,
+      "awayScore": 28,
       "winner": null,
       "tie": false,
       "picks": {
@@ -23,7 +23,7 @@
         "Giraffes": "SF"
       },
       "picksRevealed": true,
-      "clockReport": "12:26 - 3rd",
+      "clockReport": "11:33 - 3rd",
       "deadline": "2026-12-17T23:15:00.000Z"
     },
     {

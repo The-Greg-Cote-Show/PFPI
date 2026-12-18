@@ -7,9 +7,9 @@
       "away": "SF",
       "kickoffISO": "2026-12-18T01:15Z",
       "hasRealTime": true,
-      "status": "in_progress",
-      "homeScore": 7,
-      "awayScore": 21,
+      "status": "scheduled",
+      "homeScore": null,
+      "awayScore": null,
       "winner": null,
       "tie": false,
       "picks": {
@@ -23,7 +23,7 @@
         "Giraffes": "SF"
       },
       "picksRevealed": true,
-      "clockReport": "14:51 - 3rd",
+      "clockReport": null,
       "deadline": "2026-12-17T23:15:00.000Z"
     },
     {

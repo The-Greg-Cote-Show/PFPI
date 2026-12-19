@@ -9,7 +9,7 @@
       "hasRealTime": true,
       "status": "in_progress",
       "homeScore": 17,
-      "awayScore": 9,
+      "awayScore": 15,
       "winner": null,
       "tie": false,
       "picks": {
@@ -23,7 +23,7 @@
         "Giraffes": "SEA"
       },
       "picksRevealed": true,
-      "clockReport": "1:41 - 3rd",
+      "clockReport": "1:29 - 3rd",
       "deadline": "2026-12-19T18:00:00.000Z"
     },
     {

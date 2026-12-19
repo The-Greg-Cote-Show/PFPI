@@ -14,6 +14,7 @@
       "tie": false,
       "picks": {
         "Lobos": "SEA",
+        "Roughriders": "SEA",
         "Maniacs": "SEA",
         "Critters": "SEA",
         "Chickens": "SEA",
@@ -38,6 +39,7 @@
       "tie": false,
       "picks": {
         "Lobos": "BUF",
+        "Roughriders": "BUF",
         "Maniacs": "BUF",
         "Critters": "CHI",
         "Chickens": "BUF",
@@ -87,6 +89,7 @@
       "tie": false,
       "picks": {
         "Lobos": "GB",
+        "Roughriders": "GB",
         "Maniacs": "GB",
         "Critters": "GB",
         "Chickens": "GB",
@@ -111,6 +114,7 @@
       "tie": false,
       "picks": {
         "Lobos": "IND",
+        "Roughriders": "IND",
         "Maniacs": "IND",
         "Critters": "TEN",
         "Chickens": "TEN",
@@ -135,6 +139,7 @@
       "tie": false,
       "picks": {
         "Lobos": "NYG",
+        "Roughriders": "NYG",
         "Maniacs": "NYG",
         "Critters": "CLE",
         "Chickens": "CLE",
@@ -159,6 +164,7 @@
       "tie": false,
       "picks": {
         "Lobos": "PIT",
+        "Roughriders": "PIT",
         "Maniacs": "PIT",
         "Critters": "PIT",
         "Chickens": "PIT",
@@ -183,6 +189,7 @@
       "tie": false,
       "picks": {
         "Lobos": "TB",
+        "Roughriders": "TB",
         "Maniacs": "TB",
         "Critters": "TB",
         "Chickens": "TB",
@@ -207,6 +214,7 @@
       "tie": false,
       "picks": {
         "Lobos": "WAS",
+        "Roughriders": "WAS",
         "Maniacs": "WAS",
         "Critters": "WAS",
         "Chickens": "WAS",
@@ -231,6 +239,7 @@
       "tie": false,
       "picks": {
         "Lobos": "CIN",
+        "Roughriders": "CIN",
         "Maniacs": "CIN",
         "Critters": "CIN",
         "Chickens": "CIN",
@@ -255,6 +264,7 @@
       "tie": false,
       "picks": {
         "Lobos": "HOU",
+        "Roughriders": "HOU",
         "Maniacs": "JAX",
         "Critters": "HOU",
         "Chickens": "HOU",
@@ -279,6 +289,7 @@
       "tie": false,
       "picks": {
         "Lobos": "NYJ",
+        "Roughriders": "NYJ",
         "Maniacs": "NYJ",
         "Critters": "NYJ",
         "Chickens": "NYJ",
@@ -303,6 +314,7 @@
       "tie": false,
       "picks": {
         "Lobos": "DEN",
+        "Roughriders": "DEN",
         "Maniacs": "DEN",
         "Critters": "DEN",
         "Chickens": "DEN",
@@ -327,6 +339,7 @@
       "tie": false,
       "picks": {
         "Lobos": "LA",
+        "Roughriders": "LA",
         "Maniacs": "LA",
         "Critters": "LA",
         "Chickens": "LA",
@@ -351,6 +364,7 @@
       "tie": false,
       "picks": {
         "Lobos": "DET",
+        "Roughriders": "MIN",
         "Maniacs": "DET",
         "Critters": "DET",
         "Chickens": "DET",
@@ -375,6 +389,7 @@
       "tie": false,
       "picks": {
         "Lobos": "KC",
+        "Roughriders": "KC",
         "Maniacs": "KC",
         "Critters": "KC",
         "Chickens": "KC",

@@ -12,8 +12,16 @@
       "awayScore": null,
       "winner": null,
       "tie": false,
-      "picks": {},
-      "picksRevealed": false,
+      "picks": {
+        "Lobos": "SEA",
+        "Maniacs": "SEA",
+        "Critters": "SEA",
+        "Chickens": "SEA",
+        "Ferraris": "SEA",
+        "Llamas": "SEA",
+        "Giraffes": "SEA"
+      },
+      "picksRevealed": true,
       "clockReport": null,
       "deadline": "2026-12-19T18:00:00.000Z"
     },
@@ -28,8 +36,16 @@
       "awayScore": null,
       "winner": null,
       "tie": false,
-      "picks": {},
-      "picksRevealed": false,
+      "picks": {
+        "Lobos": "BUF",
+        "Maniacs": "BUF",
+        "Critters": "CHI",
+        "Chickens": "BUF",
+        "Ferraris": "BUF",
+        "Llamas": "CHI",
+        "Giraffes": "BUF"
+      },
+      "picksRevealed": true,
       "clockReport": null,
       "deadline": "2026-12-19T18:00:00.000Z"
     },
@@ -69,8 +85,16 @@
       "awayScore": null,
       "winner": null,
       "tie": false,
-      "picks": {},
-      "picksRevealed": false,
+      "picks": {
+        "Lobos": "GB",
+        "Maniacs": "GB",
+        "Critters": "GB",
+        "Chickens": "GB",
+        "Ferraris": "GB",
+        "Llamas": "GB",
+        "Giraffes": "GB"
+      },
+      "picksRevealed": true,
       "clockReport": null,
       "deadline": "2026-12-19T18:00:00.000Z"
     },
@@ -85,8 +109,16 @@
       "awayScore": null,
       "winner": null,
       "tie": false,
-      "picks": {},
-      "picksRevealed": false,
+      "picks": {
+        "Lobos": "IND",
+        "Maniacs": "IND",
+        "Critters": "TEN",
+        "Chickens": "TEN",
+        "Ferraris": "IND",
+        "Llamas": "TEN",
+        "Giraffes": "IND"
+      },
+      "picksRevealed": true,
       "clockReport": null,
       "deadline": "2026-12-19T18:00:00.000Z"
     },
@@ -101,8 +133,16 @@
       "awayScore": null,
       "winner": null,
       "tie": false,
-      "picks": {},
-      "picksRevealed": false,
+      "picks": {
+        "Lobos": "NYG",
+        "Maniacs": "NYG",
+        "Critters": "CLE",
+        "Chickens": "CLE",
+        "Ferraris": "CLE",
+        "Llamas": "CLE",
+        "Giraffes": "CLE"
+      },
+      "picksRevealed": true,
       "clockReport": null,
       "deadline": "2026-12-19T18:00:00.000Z"
     },
@@ -117,8 +157,16 @@
       "awayScore": null,
       "winner": null,
       "tie": false,
-      "picks": {},
-      "picksRevealed": false,
+      "picks": {
+        "Lobos": "PIT",
+        "Maniacs": "PIT",
+        "Critters": "PIT",
+        "Chickens": "PIT",
+        "Ferraris": "PIT",
+        "Llamas": "BAL",
+        "Giraffes": "PIT"
+      },
+      "picksRevealed": true,
       "clockReport": null,
       "deadline": "2026-12-19T18:00:00.000Z"
     },
@@ -133,8 +181,16 @@
       "awayScore": null,
       "winner": null,
       "tie": false,
-      "picks": {},
-      "picksRevealed": false,
+      "picks": {
+        "Lobos": "TB",
+        "Maniacs": "TB",
+        "Critters": "TB",
+        "Chickens": "TB",
+        "Ferraris": "TB",
+        "Llamas": "TB",
+        "Giraffes": "TB"
+      },
+      "picksRevealed": true,
       "clockReport": null,
       "deadline": "2026-12-19T18:00:00.000Z"
     },
@@ -149,8 +205,16 @@
       "awayScore": null,
       "winner": null,
       "tie": false,
-      "picks": {},
-      "picksRevealed": false,
+      "picks": {
+        "Lobos": "WAS",
+        "Maniacs": "WAS",
+        "Critters": "WAS",
+        "Chickens": "WAS",
+        "Ferraris": "ATL",
+        "Llamas": "WAS",
+        "Giraffes": "WAS"
+      },
+      "picksRevealed": true,
       "clockReport": null,
       "deadline": "2026-12-19T18:00:00.000Z"
     },
@@ -165,8 +229,16 @@
       "awayScore": null,
       "winner": null,
       "tie": false,
-      "picks": {},
-      "picksRevealed": false,
+      "picks": {
+        "Lobos": "CIN",
+        "Maniacs": "CIN",
+        "Critters": "CIN",
+        "Chickens": "CIN",
+        "Ferraris": "CAR",
+        "Llamas": "CIN",
+        "Giraffes": "CIN"
+      },
+      "picksRevealed": true,
       "clockReport": null,
       "deadline": "2026-12-19T18:00:00.000Z"
     },
@@ -181,8 +253,16 @@
       "awayScore": null,
       "winner": null,
       "tie": false,
-      "picks": {},
-      "picksRevealed": false,
+      "picks": {
+        "Lobos": "HOU",
+        "Maniacs": "JAX",
+        "Critters": "HOU",
+        "Chickens": "HOU",
+        "Ferraris": "JAX",
+        "Llamas": "HOU",
+        "Giraffes": "JAX"
+      },
+      "picksRevealed": true,
       "clockReport": null,
       "deadline": "2026-12-19T18:00:00.000Z"
     },
@@ -197,8 +277,16 @@
       "awayScore": null,
       "winner": null,
       "tie": false,
-      "picks": {},
-      "picksRevealed": false,
+      "picks": {
+        "Lobos": "NYJ",
+        "Maniacs": "NYJ",
+        "Critters": "NYJ",
+        "Chickens": "NYJ",
+        "Ferraris": "NYJ",
+        "Llamas": "NYJ",
+        "Giraffes": "ARI"
+      },
+      "picksRevealed": true,
       "clockReport": null,
       "deadline": "2026-12-19T18:00:00.000Z"
     },
@@ -213,8 +301,16 @@
       "awayScore": null,
       "winner": null,
       "tie": false,
-      "picks": {},
-      "picksRevealed": false,
+      "picks": {
+        "Lobos": "DEN",
+        "Maniacs": "DEN",
+        "Critters": "DEN",
+        "Chickens": "DEN",
+        "Ferraris": "DEN",
+        "Llamas": "DEN",
+        "Giraffes": "DEN"
+      },
+      "picksRevealed": true,
       "clockReport": null,
       "deadline": "2026-12-19T18:00:00.000Z"
     },
@@ -229,8 +325,16 @@
       "awayScore": null,
       "winner": null,
       "tie": false,
-      "picks": {},
-      "picksRevealed": false,
+      "picks": {
+        "Lobos": "LA",
+        "Maniacs": "LA",
+        "Critters": "LA",
+        "Chickens": "LA",
+        "Ferraris": "LA",
+        "Llamas": "LA",
+        "Giraffes": "LA"
+      },
+      "picksRevealed": true,
       "clockReport": null,
       "deadline": "2026-12-19T18:00:00.000Z"
     },
@@ -245,8 +349,16 @@
       "awayScore": null,
       "winner": null,
       "tie": false,
-      "picks": {},
-      "picksRevealed": false,
+      "picks": {
+        "Lobos": "DET",
+        "Maniacs": "DET",
+        "Critters": "DET",
+        "Chickens": "DET",
+        "Ferraris": "MIN",
+        "Llamas": "MIN",
+        "Giraffes": "MIN"
+      },
+      "picksRevealed": true,
       "clockReport": null,
       "deadline": "2026-12-19T18:00:00.000Z"
     },
@@ -261,8 +373,16 @@
       "awayScore": null,
       "winner": null,
       "tie": false,
-      "picks": {},
-      "picksRevealed": false,
+      "picks": {
+        "Lobos": "KC",
+        "Maniacs": "KC",
+        "Critters": "KC",
+        "Chickens": "KC",
+        "Ferraris": "KC",
+        "Llamas": "KC",
+        "Giraffes": "KC"
+      },
+      "picksRevealed": true,
       "clockReport": null,
       "deadline": "2026-12-19T18:00:00.000Z"
     }

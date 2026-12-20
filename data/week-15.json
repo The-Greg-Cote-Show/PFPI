@@ -33,7 +33,7 @@
       "kickoffISO": "2026-12-20T18:00Z",
       "hasRealTime": true,
       "status": "in_progress",
-      "homeScore": 0,
+      "homeScore": 6,
       "awayScore": 0,
       "winner": null,
       "tie": false,
@@ -48,7 +48,7 @@
         "Giraffes": "IND"
       },
       "picksRevealed": true,
-      "clockReport": "11:09 - 1st",
+      "clockReport": "10:33 - 1st",
       "deadline": "2026-12-19T18:00:00.000Z"
     },
     {
@@ -98,7 +98,7 @@
         "Giraffes": "PIT"
       },
       "picksRevealed": true,
-      "clockReport": "13:25 - 1st",
+      "clockReport": "13:14 - 1st",
       "deadline": "2026-12-19T18:00:00.000Z"
     },
     {
@@ -123,7 +123,7 @@
         "Giraffes": "TB"
       },
       "picksRevealed": true,
-      "clockReport": "13:37 - 1st",
+      "clockReport": "13:27 - 1st",
       "deadline": "2026-12-19T18:00:00.000Z"
     },
     {
@@ -148,7 +148,7 @@
         "Giraffes": "WAS"
       },
       "picksRevealed": true,
-      "clockReport": "11:25 - 1st",
+      "clockReport": "11:06 - 1st",
       "deadline": "2026-12-19T18:00:00.000Z"
     },
     {

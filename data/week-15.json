@@ -2,31 +2,6 @@
   "week": 15,
   "games": [
     {
-      "id": "2026_15_SEA_PHI",
-      "home": "PHI",
-      "away": "SEA",
-      "kickoffISO": "2026-12-19T22:00Z",
-      "hasRealTime": true,
-      "status": "final",
-      "homeScore": 17,
-      "awayScore": 25,
-      "winner": "SEA",
-      "tie": false,
-      "picks": {
-        "Lobos": "SEA",
-        "Roughriders": "SEA",
-        "Maniacs": "SEA",
-        "Critters": "SEA",
-        "Chickens": "SEA",
-        "Ferraris": "SEA",
-        "Llamas": "SEA",
-        "Giraffes": "SEA"
-      },
-      "picksRevealed": true,
-      "clockReport": null,
-      "deadline": "2026-12-19T18:00:00.000Z"
-    },
-    {
       "id": "2026_15_CHI_BUF",
       "home": "BUF",
       "away": "CHI",
@@ -46,6 +21,31 @@
         "Ferraris": "BUF",
         "Llamas": "CHI",
         "Giraffes": "BUF"
+      },
+      "picksRevealed": true,
+      "clockReport": null,
+      "deadline": "2026-12-19T18:00:00.000Z"
+    },
+    {
+      "id": "2026_15_SEA_PHI",
+      "home": "PHI",
+      "away": "SEA",
+      "kickoffISO": "2026-12-19T22:00Z",
+      "hasRealTime": true,
+      "status": "final",
+      "homeScore": 17,
+      "awayScore": 25,
+      "winner": "SEA",
+      "tie": false,
+      "picks": {
+        "Lobos": "SEA",
+        "Roughriders": "SEA",
+        "Maniacs": "SEA",
+        "Critters": "SEA",
+        "Chickens": "SEA",
+        "Ferraris": "SEA",
+        "Llamas": "SEA",
+        "Giraffes": "SEA"
       },
       "picksRevealed": true,
       "clockReport": null,

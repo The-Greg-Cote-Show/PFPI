@@ -8,7 +8,7 @@
       "kickoffISO": "2026-12-20T18:00Z",
       "hasRealTime": true,
       "status": "in_progress",
-      "homeScore": 14,
+      "homeScore": 21,
       "awayScore": 7,
       "winner": null,
       "tie": false,
@@ -23,7 +23,7 @@
         "Giraffes": "GB"
       },
       "picksRevealed": true,
-      "clockReport": "13:39 - 4th",
+      "clockReport": "13:35 - 4th",
       "deadline": "2026-12-19T18:00:00.000Z"
     },
     {
@@ -58,7 +58,7 @@
       "kickoffISO": "2026-12-20T18:00Z",
       "hasRealTime": true,
       "status": "in_progress",
-      "homeScore": 13,
+      "homeScore": 14,
       "awayScore": 10,
       "winner": null,
       "tie": false,
@@ -173,7 +173,7 @@
         "Giraffes": "CIN"
       },
       "picksRevealed": true,
-      "clockReport": "4:22 - 3rd",
+      "clockReport": "4:04 - 3rd",
       "deadline": "2026-12-19T18:00:00.000Z"
     },
     {
@@ -198,7 +198,7 @@
         "Giraffes": "JAX"
       },
       "picksRevealed": true,
-      "clockReport": "5:01 - 3rd",
+      "clockReport": "3:48 - 3rd",
       "deadline": "2026-12-19T18:00:00.000Z"
     },
     {

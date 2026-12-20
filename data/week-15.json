@@ -34,7 +34,7 @@
       "hasRealTime": true,
       "status": "in_progress",
       "homeScore": 13,
-      "awayScore": 10,
+      "awayScore": 16,
       "winner": null,
       "tie": false,
       "picks": {
@@ -48,7 +48,7 @@
         "Giraffes": "DEN"
       },
       "picksRevealed": true,
-      "clockReport": "3:53 - 2nd",
+      "clockReport": "3:46 - 2nd",
       "deadline": "2026-12-19T18:00:00.000Z"
     },
     {

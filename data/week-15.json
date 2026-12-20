@@ -48,7 +48,7 @@
         "Giraffes": "IND"
       },
       "picksRevealed": true,
-      "clockReport": "15:00 - 1st",
+      "clockReport": "14:46 - 1st",
       "deadline": "2026-12-19T18:00:00.000Z"
     },
     {
@@ -98,7 +98,7 @@
         "Giraffes": "PIT"
       },
       "picksRevealed": true,
-      "clockReport": "15:00 - 1st",
+      "clockReport": "14:54 - 1st",
       "deadline": "2026-12-19T18:00:00.000Z"
     },
     {
@@ -123,7 +123,7 @@
         "Giraffes": "TB"
       },
       "picksRevealed": true,
-      "clockReport": "15:00 - 1st",
+      "clockReport": "14:54 - 1st",
       "deadline": "2026-12-19T18:00:00.000Z"
     },
     {
@@ -132,9 +132,9 @@
       "away": "ATL",
       "kickoffISO": "2026-12-20T18:00Z",
       "hasRealTime": true,
-      "status": "scheduled",
-      "homeScore": null,
-      "awayScore": null,
+      "status": "in_progress",
+      "homeScore": 0,
+      "awayScore": 0,
       "winner": null,
       "tie": false,
       "picks": {
@@ -148,7 +148,7 @@
         "Giraffes": "WAS"
       },
       "picksRevealed": true,
-      "clockReport": null,
+      "clockReport": "15:00 - 1st",
       "deadline": "2026-12-19T18:00:00.000Z"
     },
     {
@@ -173,7 +173,7 @@
         "Giraffes": "CIN"
       },
       "picksRevealed": true,
-      "clockReport": "15:00 - 1st",
+      "clockReport": "14:52 - 1st",
       "deadline": "2026-12-19T18:00:00.000Z"
     },
     {
@@ -198,7 +198,7 @@
         "Giraffes": "JAX"
       },
       "picksRevealed": true,
-      "clockReport": "14:54 - 1st",
+      "clockReport": "14:09 - 1st",
       "deadline": "2026-12-19T18:00:00.000Z"
     },
     {

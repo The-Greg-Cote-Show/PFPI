@@ -2,6 +2,31 @@
   "week": 15,
   "games": [
     {
+      "id": "2026_15_MIA_GB",
+      "home": "GB",
+      "away": "MIA",
+      "kickoffISO": "2026-12-20T18:00Z",
+      "hasRealTime": true,
+      "status": "final",
+      "homeScore": 28,
+      "awayScore": 7,
+      "winner": "GB",
+      "tie": false,
+      "picks": {
+        "Lobos": "GB",
+        "Roughriders": "GB",
+        "Maniacs": "GB",
+        "Critters": "GB",
+        "Chickens": "GB",
+        "Ferraris": "GB",
+        "Llamas": "GB",
+        "Giraffes": "GB"
+      },
+      "picksRevealed": true,
+      "clockReport": null,
+      "deadline": "2026-12-19T18:00:00.000Z"
+    },
+    {
       "id": "2026_15_IND_TEN",
       "home": "TEN",
       "away": "IND",
@@ -23,7 +48,7 @@
         "Giraffes": "IND"
       },
       "picksRevealed": true,
-      "clockReport": "6:21 - 4th",
+      "clockReport": "5:31 - 4th",
       "deadline": "2026-12-19T18:00:00.000Z"
     },
     {
@@ -73,7 +98,7 @@
         "Giraffes": "PIT"
       },
       "picksRevealed": true,
-      "clockReport": "4:56 - 4th",
+      "clockReport": "3:30 - 4th",
       "deadline": "2026-12-19T18:00:00.000Z"
     },
     {
@@ -98,7 +123,7 @@
         "Giraffes": "TB"
       },
       "picksRevealed": true,
-      "clockReport": "10:36 - 4th",
+      "clockReport": "10:21 - 4th",
       "deadline": "2026-12-19T18:00:00.000Z"
     },
     {
@@ -173,32 +198,7 @@
         "Giraffes": "JAX"
       },
       "picksRevealed": true,
-      "clockReport": "9:56 - 4th",
-      "deadline": "2026-12-19T18:00:00.000Z"
-    },
-    {
-      "id": "2026_15_MIA_GB",
-      "home": "GB",
-      "away": "MIA",
-      "kickoffISO": "2026-12-20T18:00Z",
-      "hasRealTime": true,
-      "status": "final",
-      "homeScore": 28,
-      "awayScore": 7,
-      "winner": "GB",
-      "tie": false,
-      "picks": {
-        "Lobos": "GB",
-        "Roughriders": "GB",
-        "Maniacs": "GB",
-        "Critters": "GB",
-        "Chickens": "GB",
-        "Ferraris": "GB",
-        "Llamas": "GB",
-        "Giraffes": "GB"
-      },
-      "picksRevealed": true,
-      "clockReport": null,
+      "clockReport": "9:11 - 4th",
       "deadline": "2026-12-19T18:00:00.000Z"
     },
     {

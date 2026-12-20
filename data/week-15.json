@@ -34,7 +34,7 @@
       "hasRealTime": true,
       "status": "in_progress",
       "homeScore": 20,
-      "awayScore": 0,
+      "awayScore": 7,
       "winner": null,
       "tie": false,
       "picks": {
@@ -48,7 +48,7 @@
         "Giraffes": "IND"
       },
       "picksRevealed": true,
-      "clockReport": "1:06 - 2nd",
+      "clockReport": "1:03 - 2nd",
       "deadline": "2026-12-19T18:00:00.000Z"
     },
     {
@@ -148,7 +148,7 @@
         "Giraffes": "WAS"
       },
       "picksRevealed": true,
-      "clockReport": "Halftime",
+      "clockReport": "14:54 - 3rd",
       "deadline": "2026-12-19T18:00:00.000Z"
     },
     {
@@ -159,7 +159,7 @@
       "hasRealTime": true,
       "status": "in_progress",
       "homeScore": 24,
-      "awayScore": 10,
+      "awayScore": 13,
       "winner": null,
       "tie": false,
       "picks": {
@@ -173,7 +173,7 @@
         "Giraffes": "CIN"
       },
       "picksRevealed": true,
-      "clockReport": "1:00 - 2nd",
+      "clockReport": "0:55 - 2nd",
       "deadline": "2026-12-19T18:00:00.000Z"
     },
     {
@@ -184,7 +184,7 @@
       "hasRealTime": true,
       "status": "in_progress",
       "homeScore": 0,
-      "awayScore": 12,
+      "awayScore": 13,
       "winner": null,
       "tie": false,
       "picks": {

@@ -278,6 +278,9 @@
   "tieNotes": {
     "5": [
       "NYG @ WAS"
+    ],
+    "15": [
+      "BAL @ PIT"
     ]
   },
   "weeklyTitles": {
@@ -2553,5 +2556,5 @@
     }
   },
   "throughWeek": 15,
-  "updatedAt": "2026-12-20T21:37:49.884Z"
+  "updatedAt": "2026-12-20T21:38:56.014Z"
 }

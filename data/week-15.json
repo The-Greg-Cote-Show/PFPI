@@ -23,7 +23,7 @@
         "Giraffes": "PIT"
       },
       "picksRevealed": true,
-      "clockReport": "2:50 - OT",
+      "clockReport": "2:00 - OT",
       "deadline": "2026-12-19T18:00:00.000Z"
     },
     {
@@ -48,7 +48,7 @@
         "Giraffes": "ARI"
       },
       "picksRevealed": true,
-      "clockReport": "8:21 - 1st",
+      "clockReport": "7:41 - 1st",
       "deadline": "2026-12-19T18:00:00.000Z"
     },
     {
@@ -257,9 +257,9 @@
       "away": "DAL",
       "kickoffISO": "2026-12-20T21:25Z",
       "hasRealTime": true,
-      "status": "scheduled",
-      "homeScore": null,
-      "awayScore": null,
+      "status": "in_progress",
+      "homeScore": 0,
+      "awayScore": 0,
       "winner": null,
       "tie": false,
       "picks": {
@@ -273,7 +273,7 @@
         "Giraffes": "LA"
       },
       "picksRevealed": true,
-      "clockReport": null,
+      "clockReport": "15:00 - 1st",
       "deadline": "2026-12-19T18:00:00.000Z"
     },
     {

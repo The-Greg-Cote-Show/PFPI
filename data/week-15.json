@@ -23,7 +23,7 @@
         "Giraffes": "PIT"
       },
       "picksRevealed": true,
-      "clockReport": "1:20 - OT",
+      "clockReport": "0:38 - OT",
       "deadline": "2026-12-19T18:00:00.000Z"
     },
     {
@@ -234,7 +234,7 @@
       "hasRealTime": true,
       "status": "in_progress",
       "homeScore": 0,
-      "awayScore": 0,
+      "awayScore": 3,
       "winner": null,
       "tie": false,
       "picks": {
@@ -273,7 +273,7 @@
         "Giraffes": "LA"
       },
       "picksRevealed": true,
-      "clockReport": "11:22 - 1st",
+      "clockReport": "10:39 - 1st",
       "deadline": "2026-12-19T18:00:00.000Z"
     },
     {

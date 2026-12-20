@@ -2,31 +2,6 @@
   "week": 15,
   "games": [
     {
-      "id": "2026_15_MIA_GB",
-      "home": "GB",
-      "away": "MIA",
-      "kickoffISO": "2026-12-20T18:00Z",
-      "hasRealTime": true,
-      "status": "in_progress",
-      "homeScore": 28,
-      "awayScore": 7,
-      "winner": null,
-      "tie": false,
-      "picks": {
-        "Lobos": "GB",
-        "Roughriders": "GB",
-        "Maniacs": "GB",
-        "Critters": "GB",
-        "Chickens": "GB",
-        "Ferraris": "GB",
-        "Llamas": "GB",
-        "Giraffes": "GB"
-      },
-      "picksRevealed": true,
-      "clockReport": "0:36 - 4th",
-      "deadline": "2026-12-19T18:00:00.000Z"
-    },
-    {
       "id": "2026_15_IND_TEN",
       "home": "TEN",
       "away": "IND",
@@ -48,7 +23,7 @@
         "Giraffes": "IND"
       },
       "picksRevealed": true,
-      "clockReport": "6:59 - 4th",
+      "clockReport": "6:21 - 4th",
       "deadline": "2026-12-19T18:00:00.000Z"
     },
     {
@@ -73,7 +48,7 @@
         "Giraffes": "CLE"
       },
       "picksRevealed": true,
-      "clockReport": "2:34 - 4th",
+      "clockReport": "2:00 - 4th",
       "deadline": "2026-12-19T18:00:00.000Z"
     },
     {
@@ -198,7 +173,32 @@
         "Giraffes": "JAX"
       },
       "picksRevealed": true,
-      "clockReport": "10:41 - 4th",
+      "clockReport": "9:56 - 4th",
+      "deadline": "2026-12-19T18:00:00.000Z"
+    },
+    {
+      "id": "2026_15_MIA_GB",
+      "home": "GB",
+      "away": "MIA",
+      "kickoffISO": "2026-12-20T18:00Z",
+      "hasRealTime": true,
+      "status": "final",
+      "homeScore": 28,
+      "awayScore": 7,
+      "winner": "GB",
+      "tie": false,
+      "picks": {
+        "Lobos": "GB",
+        "Roughriders": "GB",
+        "Maniacs": "GB",
+        "Critters": "GB",
+        "Chickens": "GB",
+        "Ferraris": "GB",
+        "Llamas": "GB",
+        "Giraffes": "GB"
+      },
+      "picksRevealed": true,
+      "clockReport": null,
       "deadline": "2026-12-19T18:00:00.000Z"
     },
     {

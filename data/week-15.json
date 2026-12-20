@@ -7,10 +7,10 @@
       "away": "SEA",
       "kickoffISO": "2026-12-19T22:00Z",
       "hasRealTime": true,
-      "status": "in_progress",
+      "status": "final",
       "homeScore": 17,
       "awayScore": 25,
-      "winner": null,
+      "winner": "SEA",
       "tie": false,
       "picks": {
         "Lobos": "SEA",
@@ -23,7 +23,7 @@
         "Giraffes": "SEA"
       },
       "picksRevealed": true,
-      "clockReport": "0:04 - 4th",
+      "clockReport": null,
       "deadline": "2026-12-19T18:00:00.000Z"
     },
     {

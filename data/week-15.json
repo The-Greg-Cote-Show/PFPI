@@ -8,7 +8,7 @@
       "kickoffISO": "2026-12-20T21:05Z",
       "hasRealTime": true,
       "status": "in_progress",
-      "homeScore": 6,
+      "homeScore": 7,
       "awayScore": 27,
       "winner": null,
       "tie": false,
@@ -73,7 +73,7 @@
         "Giraffes": "LA"
       },
       "picksRevealed": true,
-      "clockReport": "5:27 - 3rd",
+      "clockReport": "4:51 - 3rd",
       "deadline": "2026-12-19T18:00:00.000Z"
     },
     {

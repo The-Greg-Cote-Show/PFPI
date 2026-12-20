@@ -23,7 +23,7 @@
         "Giraffes": "PIT"
       },
       "picksRevealed": true,
-      "clockReport": "6:25 - OT",
+      "clockReport": "5:46 - OT",
       "deadline": "2026-12-19T18:00:00.000Z"
     },
     {
@@ -48,32 +48,7 @@
         "Giraffes": "TB"
       },
       "picksRevealed": true,
-      "clockReport": "0:27 - 4th",
-      "deadline": "2026-12-19T18:00:00.000Z"
-    },
-    {
-      "id": "2026_15_JAX_HOU",
-      "home": "HOU",
-      "away": "JAX",
-      "kickoffISO": "2026-12-20T18:00Z",
-      "hasRealTime": true,
-      "status": "final",
-      "homeScore": 10,
-      "awayScore": 16,
-      "winner": "JAX",
-      "tie": false,
-      "picks": {
-        "Lobos": "HOU",
-        "Roughriders": "HOU",
-        "Maniacs": "JAX",
-        "Critters": "HOU",
-        "Chickens": "HOU",
-        "Ferraris": "JAX",
-        "Llamas": "HOU",
-        "Giraffes": "JAX"
-      },
-      "picksRevealed": true,
-      "clockReport": null,
+      "clockReport": "0:19 - 4th",
       "deadline": "2026-12-19T18:00:00.000Z"
     },
     {
@@ -221,6 +196,31 @@
         "Ferraris": "CAR",
         "Llamas": "CIN",
         "Giraffes": "CIN"
+      },
+      "picksRevealed": true,
+      "clockReport": null,
+      "deadline": "2026-12-19T18:00:00.000Z"
+    },
+    {
+      "id": "2026_15_JAX_HOU",
+      "home": "HOU",
+      "away": "JAX",
+      "kickoffISO": "2026-12-20T18:00Z",
+      "hasRealTime": true,
+      "status": "final",
+      "homeScore": 10,
+      "awayScore": 16,
+      "winner": "JAX",
+      "tie": false,
+      "picks": {
+        "Lobos": "HOU",
+        "Roughriders": "HOU",
+        "Maniacs": "JAX",
+        "Critters": "HOU",
+        "Chickens": "HOU",
+        "Ferraris": "JAX",
+        "Llamas": "HOU",
+        "Giraffes": "JAX"
       },
       "picksRevealed": true,
       "clockReport": null,

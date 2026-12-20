@@ -2,31 +2,6 @@
   "week": 15,
   "games": [
     {
-      "id": "2026_15_CHI_BUF",
-      "home": "BUF",
-      "away": "CHI",
-      "kickoffISO": "2026-12-20T01:20Z",
-      "hasRealTime": true,
-      "status": "final",
-      "homeScore": 34,
-      "awayScore": 28,
-      "winner": "BUF",
-      "tie": false,
-      "picks": {
-        "Lobos": "BUF",
-        "Roughriders": "BUF",
-        "Maniacs": "BUF",
-        "Critters": "CHI",
-        "Chickens": "BUF",
-        "Ferraris": "BUF",
-        "Llamas": "CHI",
-        "Giraffes": "BUF"
-      },
-      "picksRevealed": true,
-      "clockReport": null,
-      "deadline": "2026-12-19T18:00:00.000Z"
-    },
-    {
       "id": "2026_15_SEA_PHI",
       "home": "PHI",
       "away": "SEA",
@@ -46,6 +21,31 @@
         "Ferraris": "SEA",
         "Llamas": "SEA",
         "Giraffes": "SEA"
+      },
+      "picksRevealed": true,
+      "clockReport": null,
+      "deadline": "2026-12-19T18:00:00.000Z"
+    },
+    {
+      "id": "2026_15_CHI_BUF",
+      "home": "BUF",
+      "away": "CHI",
+      "kickoffISO": "2026-12-20T01:20Z",
+      "hasRealTime": true,
+      "status": "final",
+      "homeScore": 34,
+      "awayScore": 28,
+      "winner": "BUF",
+      "tie": false,
+      "picks": {
+        "Lobos": "BUF",
+        "Roughriders": "BUF",
+        "Maniacs": "BUF",
+        "Critters": "CHI",
+        "Chickens": "BUF",
+        "Ferraris": "BUF",
+        "Llamas": "CHI",
+        "Giraffes": "BUF"
       },
       "picksRevealed": true,
       "clockReport": null,

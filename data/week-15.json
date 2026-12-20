@@ -23,7 +23,7 @@
         "Giraffes": "PIT"
       },
       "picksRevealed": true,
-      "clockReport": "5:41 - OT",
+      "clockReport": "4:59 - OT",
       "deadline": "2026-12-19T18:00:00.000Z"
     },
     {
@@ -32,10 +32,10 @@
       "away": "NO",
       "kickoffISO": "2026-12-20T18:00Z",
       "hasRealTime": true,
-      "status": "in_progress",
+      "status": "final",
       "homeScore": 20,
       "awayScore": 32,
-      "winner": null,
+      "winner": "NO",
       "tie": false,
       "picks": {
         "Lobos": "TB",
@@ -48,7 +48,7 @@
         "Giraffes": "TB"
       },
       "picksRevealed": true,
-      "clockReport": "0:14 - 4th",
+      "clockReport": null,
       "deadline": "2026-12-19T18:00:00.000Z"
     },
     {
@@ -73,7 +73,7 @@
         "Giraffes": "ARI"
       },
       "picksRevealed": true,
-      "clockReport": "10:32 - 1st",
+      "clockReport": "9:13 - 1st",
       "deadline": "2026-12-19T18:00:00.000Z"
     },
     {

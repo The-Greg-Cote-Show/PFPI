@@ -9,7 +9,7 @@
       "hasRealTime": true,
       "status": "in_progress",
       "homeScore": 0,
-      "awayScore": 20,
+      "awayScore": 26,
       "winner": null,
       "tie": false,
       "picks": {
@@ -23,7 +23,7 @@
         "Giraffes": "ARI"
       },
       "picksRevealed": true,
-      "clockReport": "3:29 - 3rd",
+      "clockReport": "2:36 - 3rd",
       "deadline": "2026-12-19T18:00:00.000Z"
     },
     {
@@ -73,7 +73,7 @@
         "Giraffes": "LA"
       },
       "picksRevealed": true,
-      "clockReport": "6:18 - 3rd",
+      "clockReport": "6:17 - 3rd",
       "deadline": "2026-12-19T18:00:00.000Z"
     },
     {

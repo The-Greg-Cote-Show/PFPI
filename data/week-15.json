@@ -48,7 +48,7 @@
         "Giraffes": "PIT"
       },
       "picksRevealed": true,
-      "clockReport": "7:14 - OT",
+      "clockReport": "7:03 - OT",
       "deadline": "2026-12-19T18:00:00.000Z"
     },
     {
@@ -73,7 +73,7 @@
         "Giraffes": "TB"
       },
       "picksRevealed": true,
-      "clockReport": "0:51 - 4th",
+      "clockReport": "0:27 - 4th",
       "deadline": "2026-12-19T18:00:00.000Z"
     },
     {
@@ -107,10 +107,10 @@
       "away": "JAX",
       "kickoffISO": "2026-12-20T18:00Z",
       "hasRealTime": true,
-      "status": "in_progress",
+      "status": "final",
       "homeScore": 10,
       "awayScore": 16,
-      "winner": null,
+      "winner": "JAX",
       "tie": false,
       "picks": {
         "Lobos": "HOU",
@@ -123,7 +123,7 @@
         "Giraffes": "JAX"
       },
       "picksRevealed": true,
-      "clockReport": "0:02 - 4th",
+      "clockReport": null,
       "deadline": "2026-12-19T18:00:00.000Z"
     },
     {
@@ -223,7 +223,7 @@
         "Giraffes": "ARI"
       },
       "picksRevealed": true,
-      "clockReport": "10:40 - 1st",
+      "clockReport": "10:32 - 1st",
       "deadline": "2026-12-19T18:00:00.000Z"
     },
     {

@@ -7,11 +7,11 @@
       "away": "BAL",
       "kickoffISO": "2026-12-20T18:00Z",
       "hasRealTime": true,
-      "status": "in_progress",
+      "status": "final",
       "homeScore": 13,
       "awayScore": 13,
       "winner": null,
-      "tie": false,
+      "tie": true,
       "picks": {
         "Lobos": "PIT",
         "Roughriders": "PIT",
@@ -23,7 +23,7 @@
         "Giraffes": "PIT"
       },
       "picksRevealed": true,
-      "clockReport": "0:03 - OT",
+      "clockReport": null,
       "deadline": "2026-12-19T18:00:00.000Z"
     },
     {
@@ -73,7 +73,7 @@
         "Giraffes": "DEN"
       },
       "picksRevealed": true,
-      "clockReport": "7:55 - 1st",
+      "clockReport": "6:39 - 1st",
       "deadline": "2026-12-19T18:00:00.000Z"
     },
     {
@@ -98,7 +98,7 @@
         "Giraffes": "LA"
       },
       "picksRevealed": true,
-      "clockReport": "8:40 - 1st",
+      "clockReport": "8:34 - 1st",
       "deadline": "2026-12-19T18:00:00.000Z"
     },
     {

@@ -27,6 +27,31 @@
       "deadline": "2026-12-19T18:00:00.000Z"
     },
     {
+      "id": "2026_15_NO_TB",
+      "home": "TB",
+      "away": "NO",
+      "kickoffISO": "2026-12-20T18:00Z",
+      "hasRealTime": true,
+      "status": "final",
+      "homeScore": 20,
+      "awayScore": 32,
+      "winner": "NO",
+      "tie": false,
+      "picks": {
+        "Lobos": "TB",
+        "Roughriders": "TB",
+        "Maniacs": "TB",
+        "Critters": "TB",
+        "Chickens": "TB",
+        "Ferraris": "TB",
+        "Llamas": "TB",
+        "Giraffes": "TB"
+      },
+      "picksRevealed": true,
+      "clockReport": null,
+      "deadline": "2026-12-19T18:00:00.000Z"
+    },
+    {
       "id": "2026_15_NYJ_ARI",
       "home": "ARI",
       "away": "NYJ",
@@ -48,7 +73,7 @@
         "Giraffes": "ARI"
       },
       "picksRevealed": true,
-      "clockReport": "4:58 - 1st",
+      "clockReport": "4:53 - 1st",
       "deadline": "2026-12-19T18:00:00.000Z"
     },
     {
@@ -121,31 +146,6 @@
         "Ferraris": "CLE",
         "Llamas": "CLE",
         "Giraffes": "CLE"
-      },
-      "picksRevealed": true,
-      "clockReport": null,
-      "deadline": "2026-12-19T18:00:00.000Z"
-    },
-    {
-      "id": "2026_15_NO_TB",
-      "home": "TB",
-      "away": "NO",
-      "kickoffISO": "2026-12-20T18:00Z",
-      "hasRealTime": true,
-      "status": "final",
-      "homeScore": 20,
-      "awayScore": 32,
-      "winner": "NO",
-      "tie": false,
-      "picks": {
-        "Lobos": "TB",
-        "Roughriders": "TB",
-        "Maniacs": "TB",
-        "Critters": "TB",
-        "Chickens": "TB",
-        "Ferraris": "TB",
-        "Llamas": "TB",
-        "Giraffes": "TB"
       },
       "picksRevealed": true,
       "clockReport": null,
@@ -273,7 +273,7 @@
         "Giraffes": "LA"
       },
       "picksRevealed": true,
-      "clockReport": "10:25 - 1st",
+      "clockReport": "9:49 - 1st",
       "deadline": "2026-12-19T18:00:00.000Z"
     },
     {

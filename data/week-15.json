@@ -7,10 +7,10 @@
       "away": "CHI",
       "kickoffISO": "2026-12-20T01:20Z",
       "hasRealTime": true,
-      "status": "in_progress",
+      "status": "final",
       "homeScore": 34,
       "awayScore": 28,
-      "winner": null,
+      "winner": "BUF",
       "tie": false,
       "picks": {
         "Lobos": "BUF",
@@ -23,7 +23,7 @@
         "Giraffes": "BUF"
       },
       "picksRevealed": true,
-      "clockReport": "0:09 - 4th",
+      "clockReport": null,
       "deadline": "2026-12-19T18:00:00.000Z"
     },
     {

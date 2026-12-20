@@ -98,7 +98,7 @@
         "Giraffes": "PIT"
       },
       "picksRevealed": true,
-      "clockReport": "13:45 - 4th",
+      "clockReport": "12:54 - 4th",
       "deadline": "2026-12-19T18:00:00.000Z"
     },
     {
@@ -183,7 +183,7 @@
       "kickoffISO": "2026-12-20T18:00Z",
       "hasRealTime": true,
       "status": "in_progress",
-      "homeScore": 3,
+      "homeScore": 10,
       "awayScore": 16,
       "winner": null,
       "tie": false,
@@ -198,7 +198,7 @@
         "Giraffes": "JAX"
       },
       "picksRevealed": true,
-      "clockReport": "1:21 - 3rd",
+      "clockReport": "1:13 - 3rd",
       "deadline": "2026-12-19T18:00:00.000Z"
     },
     {

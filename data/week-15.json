@@ -7,9 +7,9 @@
       "away": "DET",
       "kickoffISO": "2026-12-21T01:20Z",
       "hasRealTime": true,
-      "status": "in_progress",
-      "homeScore": 0,
-      "awayScore": 3,
+      "status": "scheduled",
+      "homeScore": null,
+      "awayScore": null,
       "winner": null,
       "tie": false,
       "picks": {
@@ -23,7 +23,7 @@
         "Giraffes": "MIN"
       },
       "picksRevealed": true,
-      "clockReport": "8:27 - 1st",
+      "clockReport": null,
       "deadline": "2026-12-19T18:00:00.000Z"
     },
     {

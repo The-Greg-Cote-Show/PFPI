@@ -23,32 +23,7 @@
         "Giraffes": "DEN"
       },
       "picksRevealed": true,
-      "clockReport": "0:34 - 4th",
-      "deadline": "2026-12-19T18:00:00.000Z"
-    },
-    {
-      "id": "2026_15_DAL_LA",
-      "home": "LA",
-      "away": "DAL",
-      "kickoffISO": "2026-12-20T21:25Z",
-      "hasRealTime": true,
-      "status": "final",
-      "homeScore": 30,
-      "awayScore": 23,
-      "winner": "LA",
-      "tie": false,
-      "picks": {
-        "Lobos": "LA",
-        "Roughriders": "LA",
-        "Maniacs": "LA",
-        "Critters": "LA",
-        "Chickens": "LA",
-        "Ferraris": "LA",
-        "Llamas": "LA",
-        "Giraffes": "LA"
-      },
-      "picksRevealed": true,
-      "clockReport": null,
+      "clockReport": "0:29 - 4th",
       "deadline": "2026-12-19T18:00:00.000Z"
     },
     {
@@ -271,6 +246,31 @@
         "Ferraris": "NYJ",
         "Llamas": "NYJ",
         "Giraffes": "ARI"
+      },
+      "picksRevealed": true,
+      "clockReport": null,
+      "deadline": "2026-12-19T18:00:00.000Z"
+    },
+    {
+      "id": "2026_15_DAL_LA",
+      "home": "LA",
+      "away": "DAL",
+      "kickoffISO": "2026-12-20T21:25Z",
+      "hasRealTime": true,
+      "status": "final",
+      "homeScore": 30,
+      "awayScore": 23,
+      "winner": "LA",
+      "tie": false,
+      "picks": {
+        "Lobos": "LA",
+        "Roughriders": "LA",
+        "Maniacs": "LA",
+        "Critters": "LA",
+        "Chickens": "LA",
+        "Ferraris": "LA",
+        "Llamas": "LA",
+        "Giraffes": "LA"
       },
       "picksRevealed": true,
       "clockReport": null,

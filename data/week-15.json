@@ -2,6 +2,31 @@
   "week": 15,
   "games": [
     {
+      "id": "2026_15_DEN_LV",
+      "home": "LV",
+      "away": "DEN",
+      "kickoffISO": "2026-12-20T21:25Z",
+      "hasRealTime": true,
+      "status": "final",
+      "homeScore": 30,
+      "awayScore": 31,
+      "winner": "DEN",
+      "tie": false,
+      "picks": {
+        "Lobos": "DEN",
+        "Roughriders": "DEN",
+        "Maniacs": "DEN",
+        "Critters": "DEN",
+        "Chickens": "DEN",
+        "Ferraris": "DEN",
+        "Llamas": "DEN",
+        "Giraffes": "DEN"
+      },
+      "picksRevealed": true,
+      "clockReport": null,
+      "deadline": "2026-12-19T18:00:00.000Z"
+    },
+    {
       "id": "2026_15_MIA_GB",
       "home": "GB",
       "away": "MIA",
@@ -221,31 +246,6 @@
         "Ferraris": "NYJ",
         "Llamas": "NYJ",
         "Giraffes": "ARI"
-      },
-      "picksRevealed": true,
-      "clockReport": null,
-      "deadline": "2026-12-19T18:00:00.000Z"
-    },
-    {
-      "id": "2026_15_DEN_LV",
-      "home": "LV",
-      "away": "DEN",
-      "kickoffISO": "2026-12-20T21:25Z",
-      "hasRealTime": true,
-      "status": "final",
-      "homeScore": 30,
-      "awayScore": 31,
-      "winner": "DEN",
-      "tie": false,
-      "picks": {
-        "Lobos": "DEN",
-        "Roughriders": "DEN",
-        "Maniacs": "DEN",
-        "Critters": "DEN",
-        "Chickens": "DEN",
-        "Ferraris": "DEN",
-        "Llamas": "DEN",
-        "Giraffes": "DEN"
       },
       "picksRevealed": true,
       "clockReport": null,

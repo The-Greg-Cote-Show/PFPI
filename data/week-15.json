@@ -2,6 +2,31 @@
   "week": 15,
   "games": [
     {
+      "id": "2026_15_NYJ_ARI",
+      "home": "ARI",
+      "away": "NYJ",
+      "kickoffISO": "2026-12-20T21:05Z",
+      "hasRealTime": true,
+      "status": "final",
+      "homeScore": 14,
+      "awayScore": 35,
+      "winner": "NYJ",
+      "tie": false,
+      "picks": {
+        "Lobos": "NYJ",
+        "Roughriders": "NYJ",
+        "Maniacs": "NYJ",
+        "Critters": "NYJ",
+        "Chickens": "NYJ",
+        "Ferraris": "NYJ",
+        "Llamas": "NYJ",
+        "Giraffes": "ARI"
+      },
+      "picksRevealed": true,
+      "clockReport": null,
+      "deadline": "2026-12-19T18:00:00.000Z"
+    },
+    {
       "id": "2026_15_DEN_LV",
       "home": "LV",
       "away": "DEN",
@@ -9,7 +34,7 @@
       "hasRealTime": true,
       "status": "in_progress",
       "homeScore": 30,
-      "awayScore": 30,
+      "awayScore": 31,
       "winner": null,
       "tie": false,
       "picks": {
@@ -246,31 +271,6 @@
         "Ferraris": "JAX",
         "Llamas": "HOU",
         "Giraffes": "JAX"
-      },
-      "picksRevealed": true,
-      "clockReport": null,
-      "deadline": "2026-12-19T18:00:00.000Z"
-    },
-    {
-      "id": "2026_15_NYJ_ARI",
-      "home": "ARI",
-      "away": "NYJ",
-      "kickoffISO": "2026-12-20T21:05Z",
-      "hasRealTime": true,
-      "status": "final",
-      "homeScore": 14,
-      "awayScore": 35,
-      "winner": "NYJ",
-      "tie": false,
-      "picks": {
-        "Lobos": "NYJ",
-        "Roughriders": "NYJ",
-        "Maniacs": "NYJ",
-        "Critters": "NYJ",
-        "Chickens": "NYJ",
-        "Ferraris": "NYJ",
-        "Llamas": "NYJ",
-        "Giraffes": "ARI"
       },
       "picksRevealed": true,
       "clockReport": null,

@@ -7,10 +7,10 @@
       "away": "NYJ",
       "kickoffISO": "2026-12-20T21:05Z",
       "hasRealTime": true,
-      "status": "in_progress",
+      "status": "final",
       "homeScore": 14,
       "awayScore": 35,
-      "winner": null,
+      "winner": "NYJ",
       "tie": false,
       "picks": {
         "Lobos": "NYJ",
@@ -23,7 +23,7 @@
         "Giraffes": "ARI"
       },
       "picksRevealed": true,
-      "clockReport": "0:21 - 4th",
+      "clockReport": null,
       "deadline": "2026-12-19T18:00:00.000Z"
     },
     {
@@ -48,7 +48,7 @@
         "Giraffes": "DEN"
       },
       "picksRevealed": true,
-      "clockReport": "4:26 - 4th",
+      "clockReport": "3:43 - 4th",
       "deadline": "2026-12-19T18:00:00.000Z"
     },
     {
@@ -73,7 +73,7 @@
         "Giraffes": "LA"
       },
       "picksRevealed": true,
-      "clockReport": "2:59 - 4th",
+      "clockReport": "2:54 - 4th",
       "deadline": "2026-12-19T18:00:00.000Z"
     },
     {

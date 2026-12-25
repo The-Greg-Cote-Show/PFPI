@@ -7,10 +7,10 @@
       "away": "HOU",
       "kickoffISO": "2026-12-25T01:15Z",
       "hasRealTime": true,
-      "status": "in_progress",
+      "status": "final",
       "homeScore": 13,
       "awayScore": 17,
-      "winner": null,
+      "winner": "HOU",
       "tie": false,
       "picks": {
         "Lobos": "HOU",
@@ -23,7 +23,7 @@
         "Giraffes": "HOU"
       },
       "picksRevealed": true,
-      "clockReport": "0:05 - 4th",
+      "clockReport": null,
       "deadline": "2026-12-24T23:15:00.000Z"
     },
     {

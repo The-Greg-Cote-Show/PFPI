@@ -2,31 +2,6 @@
   "week": 16,
   "games": [
     {
-      "id": "2026_16_GB_CHI",
-      "home": "CHI",
-      "away": "GB",
-      "kickoffISO": "2026-12-25T18:00Z",
-      "hasRealTime": true,
-      "status": "final",
-      "homeScore": 21,
-      "awayScore": 19,
-      "winner": "CHI",
-      "tie": false,
-      "picks": {
-        "Lobos": "CHI",
-        "Roughriders": "CHI",
-        "Maniacs": "CHI",
-        "Critters": "CHI",
-        "Chickens": "GB",
-        "Ferraris": "CHI",
-        "Llamas": "CHI",
-        "Giraffes": "CHI"
-      },
-      "picksRevealed": true,
-      "clockReport": null,
-      "deadline": "2026-12-25T16:00:00.000Z"
-    },
-    {
       "id": "2026_16_BUF_DEN",
       "home": "DEN",
       "away": "BUF",
@@ -50,6 +25,31 @@
       "picksRevealed": true,
       "clockReport": "15:00 - 1st",
       "deadline": "2026-12-25T19:30:00.000Z"
+    },
+    {
+      "id": "2026_16_GB_CHI",
+      "home": "CHI",
+      "away": "GB",
+      "kickoffISO": "2026-12-25T18:00Z",
+      "hasRealTime": true,
+      "status": "final",
+      "homeScore": 21,
+      "awayScore": 19,
+      "winner": "CHI",
+      "tie": false,
+      "picks": {
+        "Lobos": "CHI",
+        "Roughriders": "CHI",
+        "Maniacs": "CHI",
+        "Critters": "CHI",
+        "Chickens": "GB",
+        "Ferraris": "CHI",
+        "Llamas": "CHI",
+        "Giraffes": "CHI"
+      },
+      "picksRevealed": true,
+      "clockReport": null,
+      "deadline": "2026-12-25T16:00:00.000Z"
     },
     {
       "id": "2026_16_LA_SEA",

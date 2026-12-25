@@ -7,10 +7,10 @@
       "away": "GB",
       "kickoffISO": "2026-12-25T18:00Z",
       "hasRealTime": true,
-      "status": "in_progress",
+      "status": "final",
       "homeScore": 21,
       "awayScore": 19,
-      "winner": null,
+      "winner": "CHI",
       "tie": false,
       "picks": {
         "Lobos": "CHI",
@@ -23,7 +23,7 @@
         "Giraffes": "CHI"
       },
       "picksRevealed": true,
-      "clockReport": "0:32 - 4th",
+      "clockReport": null,
       "deadline": "2026-12-25T16:00:00.000Z"
     },
     {

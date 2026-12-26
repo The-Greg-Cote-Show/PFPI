@@ -2,31 +2,6 @@
   "week": 16,
   "games": [
     {
-      "id": "2026_16_BUF_DEN",
-      "home": "DEN",
-      "away": "BUF",
-      "kickoffISO": "2026-12-25T21:30Z",
-      "hasRealTime": true,
-      "status": "final",
-      "homeScore": 20,
-      "awayScore": 24,
-      "winner": "BUF",
-      "tie": false,
-      "picks": {
-        "Lobos": "BUF",
-        "Roughriders": "BUF",
-        "Maniacs": "BUF",
-        "Critters": "BUF",
-        "Chickens": "BUF",
-        "Ferraris": "BUF",
-        "Llamas": "DEN",
-        "Giraffes": "BUF"
-      },
-      "picksRevealed": true,
-      "clockReport": null,
-      "deadline": "2026-12-25T19:30:00.000Z"
-    },
-    {
       "id": "2026_16_GB_CHI",
       "home": "CHI",
       "away": "GB",
@@ -50,6 +25,31 @@
       "picksRevealed": true,
       "clockReport": null,
       "deadline": "2026-12-25T16:00:00.000Z"
+    },
+    {
+      "id": "2026_16_BUF_DEN",
+      "home": "DEN",
+      "away": "BUF",
+      "kickoffISO": "2026-12-25T21:30Z",
+      "hasRealTime": true,
+      "status": "final",
+      "homeScore": 20,
+      "awayScore": 24,
+      "winner": "BUF",
+      "tie": false,
+      "picks": {
+        "Lobos": "BUF",
+        "Roughriders": "BUF",
+        "Maniacs": "BUF",
+        "Critters": "BUF",
+        "Chickens": "BUF",
+        "Ferraris": "BUF",
+        "Llamas": "DEN",
+        "Giraffes": "BUF"
+      },
+      "picksRevealed": true,
+      "clockReport": null,
+      "deadline": "2026-12-25T19:30:00.000Z"
     },
     {
       "id": "2026_16_LA_SEA",

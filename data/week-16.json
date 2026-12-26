@@ -7,9 +7,9 @@
       "away": "LA",
       "kickoffISO": "2026-12-26T01:15Z",
       "hasRealTime": true,
-      "status": "in_progress",
-      "homeScore": 17,
-      "awayScore": 10,
+      "status": "scheduled",
+      "homeScore": null,
+      "awayScore": null,
       "winner": null,
       "tie": false,
       "picks": {
@@ -23,7 +23,7 @@
         "Giraffes": "SEA"
       },
       "picksRevealed": true,
-      "clockReport": "6:48 - 4th",
+      "clockReport": null,
       "deadline": "2026-12-25T23:15:00.000Z"
     },
     {

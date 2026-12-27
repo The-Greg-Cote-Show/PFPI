@@ -83,7 +83,7 @@
       "kickoffISO": "2026-12-27T18:00Z",
       "hasRealTime": true,
       "status": "in_progress",
-      "homeScore": 0,
+      "homeScore": 7,
       "awayScore": 0,
       "winner": null,
       "tie": false,
@@ -98,7 +98,7 @@
         "Giraffes": "NE"
       },
       "picksRevealed": true,
-      "clockReport": "7:28 - 1st",
+      "clockReport": "7:22 - 1st",
       "deadline": "2026-12-26T18:00:00.000Z"
     },
     {

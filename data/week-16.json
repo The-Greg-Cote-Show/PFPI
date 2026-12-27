@@ -8,7 +8,7 @@
       "kickoffISO": "2026-12-27T21:05Z",
       "hasRealTime": true,
       "status": "in_progress",
-      "homeScore": 9,
+      "homeScore": 10,
       "awayScore": 0,
       "winner": null,
       "tie": false,
@@ -23,7 +23,7 @@
         "Giraffes": "LV"
       },
       "picksRevealed": true,
-      "clockReport": "12:11 - 2nd",
+      "clockReport": "11:36 - 2nd",
       "deadline": "2026-12-26T18:00:00.000Z"
     },
     {
@@ -48,7 +48,7 @@
         "Giraffes": "SF"
       },
       "picksRevealed": true,
-      "clockReport": "4:40 - 1st",
+      "clockReport": "4:08 - 1st",
       "deadline": "2026-12-26T18:00:00.000Z"
     },
     {

@@ -48,7 +48,7 @@
         "Giraffes": "LAC"
       },
       "picksRevealed": true,
-      "clockReport": "1:35 - 4th",
+      "clockReport": "1:26 - 4th",
       "deadline": "2026-12-26T18:00:00.000Z"
     },
     {
@@ -58,7 +58,7 @@
       "kickoffISO": "2026-12-27T18:00Z",
       "hasRealTime": true,
       "status": "in_progress",
-      "homeScore": 38,
+      "homeScore": 41,
       "awayScore": 16,
       "winner": null,
       "tie": false,
@@ -73,7 +73,57 @@
         "Giraffes": "NO"
       },
       "picksRevealed": true,
-      "clockReport": "3:41 - 4th",
+      "clockReport": "2:51 - 4th",
+      "deadline": "2026-12-26T18:00:00.000Z"
+    },
+    {
+      "id": "2026_16_CAR_PIT",
+      "home": "PIT",
+      "away": "CAR",
+      "kickoffISO": "2026-12-27T18:00Z",
+      "hasRealTime": true,
+      "status": "in_progress",
+      "homeScore": 6,
+      "awayScore": 16,
+      "winner": null,
+      "tie": false,
+      "picks": {
+        "Lobos": "CAR",
+        "Roughriders": "CAR",
+        "Maniacs": "CAR",
+        "Critters": "CAR",
+        "Chickens": "PIT",
+        "Ferraris": "CAR",
+        "Llamas": "PIT",
+        "Giraffes": "CAR"
+      },
+      "picksRevealed": true,
+      "clockReport": "2:33 - 4th",
+      "deadline": "2026-12-26T18:00:00.000Z"
+    },
+    {
+      "id": "2026_16_CLE_BAL",
+      "home": "BAL",
+      "away": "CLE",
+      "kickoffISO": "2026-12-27T18:00Z",
+      "hasRealTime": true,
+      "status": "in_progress",
+      "homeScore": 20,
+      "awayScore": 20,
+      "winner": null,
+      "tie": false,
+      "picks": {
+        "Lobos": "BAL",
+        "Roughriders": "BAL",
+        "Maniacs": "CLE",
+        "Critters": "CLE",
+        "Chickens": "BAL",
+        "Ferraris": "CLE",
+        "Llamas": "BAL",
+        "Giraffes": "CLE"
+      },
+      "picksRevealed": true,
+      "clockReport": "1:12 - 4th",
       "deadline": "2026-12-26T18:00:00.000Z"
     },
     {
@@ -99,56 +149,6 @@
       },
       "picksRevealed": true,
       "clockReport": null,
-      "deadline": "2026-12-26T18:00:00.000Z"
-    },
-    {
-      "id": "2026_16_CAR_PIT",
-      "home": "PIT",
-      "away": "CAR",
-      "kickoffISO": "2026-12-27T18:00Z",
-      "hasRealTime": true,
-      "status": "in_progress",
-      "homeScore": 6,
-      "awayScore": 16,
-      "winner": null,
-      "tie": false,
-      "picks": {
-        "Lobos": "CAR",
-        "Roughriders": "CAR",
-        "Maniacs": "CAR",
-        "Critters": "CAR",
-        "Chickens": "PIT",
-        "Ferraris": "CAR",
-        "Llamas": "PIT",
-        "Giraffes": "CAR"
-      },
-      "picksRevealed": true,
-      "clockReport": "2:32 - 4th",
-      "deadline": "2026-12-26T18:00:00.000Z"
-    },
-    {
-      "id": "2026_16_CLE_BAL",
-      "home": "BAL",
-      "away": "CLE",
-      "kickoffISO": "2026-12-27T18:00Z",
-      "hasRealTime": true,
-      "status": "in_progress",
-      "homeScore": 20,
-      "awayScore": 20,
-      "winner": null,
-      "tie": false,
-      "picks": {
-        "Lobos": "BAL",
-        "Roughriders": "BAL",
-        "Maniacs": "CLE",
-        "Critters": "CLE",
-        "Chickens": "BAL",
-        "Ferraris": "CLE",
-        "Llamas": "BAL",
-        "Giraffes": "CLE"
-      },
-      "picksRevealed": true,
-      "clockReport": "1:31 - 4th",
       "deadline": "2026-12-26T18:00:00.000Z"
     },
     {

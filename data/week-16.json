@@ -2,31 +2,6 @@
   "week": 16,
   "games": [
     {
-      "id": "2026_16_CLE_BAL",
-      "home": "BAL",
-      "away": "CLE",
-      "kickoffISO": "2026-12-27T18:00Z",
-      "hasRealTime": true,
-      "status": "final",
-      "homeScore": 23,
-      "awayScore": 20,
-      "winner": "BAL",
-      "tie": false,
-      "picks": {
-        "Lobos": "BAL",
-        "Roughriders": "BAL",
-        "Maniacs": "CLE",
-        "Critters": "CLE",
-        "Chickens": "BAL",
-        "Ferraris": "CLE",
-        "Llamas": "BAL",
-        "Giraffes": "CLE"
-      },
-      "picksRevealed": true,
-      "clockReport": null,
-      "deadline": "2026-12-26T18:00:00.000Z"
-    },
-    {
       "id": "2026_16_TEN_LV",
       "home": "LV",
       "away": "TEN",
@@ -48,7 +23,7 @@
         "Giraffes": "LV"
       },
       "picksRevealed": true,
-      "clockReport": "15:00 - 2nd",
+      "clockReport": "14:20 - 2nd",
       "deadline": "2026-12-26T18:00:00.000Z"
     },
     {
@@ -196,6 +171,31 @@
         "Ferraris": "CAR",
         "Llamas": "PIT",
         "Giraffes": "CAR"
+      },
+      "picksRevealed": true,
+      "clockReport": null,
+      "deadline": "2026-12-26T18:00:00.000Z"
+    },
+    {
+      "id": "2026_16_CLE_BAL",
+      "home": "BAL",
+      "away": "CLE",
+      "kickoffISO": "2026-12-27T18:00Z",
+      "hasRealTime": true,
+      "status": "final",
+      "homeScore": 23,
+      "awayScore": 20,
+      "winner": "BAL",
+      "tie": false,
+      "picks": {
+        "Lobos": "BAL",
+        "Roughriders": "BAL",
+        "Maniacs": "CLE",
+        "Critters": "CLE",
+        "Chickens": "BAL",
+        "Ferraris": "CLE",
+        "Llamas": "BAL",
+        "Giraffes": "CLE"
       },
       "picksRevealed": true,
       "clockReport": null,

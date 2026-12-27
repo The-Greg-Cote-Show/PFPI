@@ -48,7 +48,32 @@
         "Giraffes": "LV"
       },
       "picksRevealed": true,
-      "clockReport": "2:51 - 1st",
+      "clockReport": "2:07 - 1st",
+      "deadline": "2026-12-26T18:00:00.000Z"
+    },
+    {
+      "id": "2026_16_SF_KC",
+      "home": "KC",
+      "away": "SF",
+      "kickoffISO": "2026-12-27T21:25Z",
+      "hasRealTime": true,
+      "status": "in_progress",
+      "homeScore": 0,
+      "awayScore": 0,
+      "winner": null,
+      "tie": false,
+      "picks": {
+        "Lobos": "KC",
+        "Roughriders": "SF",
+        "Maniacs": "KC",
+        "Critters": "KC",
+        "Chickens": "SF",
+        "Ferraris": "SF",
+        "Llamas": "SF",
+        "Giraffes": "SF"
+      },
+      "picksRevealed": true,
+      "clockReport": "11:42 - 1st",
       "deadline": "2026-12-26T18:00:00.000Z"
     },
     {
@@ -174,31 +199,6 @@
       },
       "picksRevealed": true,
       "clockReport": null,
-      "deadline": "2026-12-26T18:00:00.000Z"
-    },
-    {
-      "id": "2026_16_SF_KC",
-      "home": "KC",
-      "away": "SF",
-      "kickoffISO": "2026-12-27T21:25Z",
-      "hasRealTime": true,
-      "status": "in_progress",
-      "homeScore": 0,
-      "awayScore": 0,
-      "winner": null,
-      "tie": false,
-      "picks": {
-        "Lobos": "KC",
-        "Roughriders": "SF",
-        "Maniacs": "KC",
-        "Critters": "KC",
-        "Chickens": "SF",
-        "Ferraris": "SF",
-        "Llamas": "SF",
-        "Giraffes": "SF"
-      },
-      "picksRevealed": true,
-      "clockReport": "13:00 - 1st",
       "deadline": "2026-12-26T18:00:00.000Z"
     },
     {

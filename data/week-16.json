@@ -82,10 +82,10 @@
       "away": "CAR",
       "kickoffISO": "2026-12-27T18:00Z",
       "hasRealTime": true,
-      "status": "in_progress",
+      "status": "final",
       "homeScore": 6,
       "awayScore": 16,
-      "winner": null,
+      "winner": "CAR",
       "tie": false,
       "picks": {
         "Lobos": "CAR",
@@ -98,7 +98,7 @@
         "Giraffes": "CAR"
       },
       "picksRevealed": true,
-      "clockReport": "0:18 - 4th",
+      "clockReport": null,
       "deadline": "2026-12-26T18:00:00.000Z"
     },
     {
@@ -123,7 +123,7 @@
         "Giraffes": "CLE"
       },
       "picksRevealed": true,
-      "clockReport": "End of 4th",
+      "clockReport": "10:00 - OT",
       "deadline": "2026-12-26T18:00:00.000Z"
     },
     {
@@ -173,7 +173,7 @@
         "Giraffes": "LV"
       },
       "picksRevealed": true,
-      "clockReport": "11:28 - 1st",
+      "clockReport": "10:12 - 1st",
       "deadline": "2026-12-26T18:00:00.000Z"
     },
     {

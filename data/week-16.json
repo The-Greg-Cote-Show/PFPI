@@ -2,31 +2,6 @@
   "week": 16,
   "games": [
     {
-      "id": "2026_16_WAS_MIN",
-      "home": "MIN",
-      "away": "WAS",
-      "kickoffISO": "2026-12-27T01:00Z",
-      "hasRealTime": true,
-      "status": "final",
-      "homeScore": 10,
-      "awayScore": 17,
-      "winner": "WAS",
-      "tie": false,
-      "picks": {
-        "Lobos": "MIN",
-        "Roughriders": "MIN",
-        "Maniacs": "MIN",
-        "Critters": "MIN",
-        "Chickens": "MIN",
-        "Ferraris": "MIN",
-        "Llamas": "MIN",
-        "Giraffes": "MIN"
-      },
-      "picksRevealed": true,
-      "clockReport": null,
-      "deadline": "2026-12-26T18:00:00.000Z"
-    },
-    {
       "id": "2026_16_CIN_IND",
       "home": "IND",
       "away": "CIN",
@@ -46,6 +21,31 @@
         "Ferraris": "CIN",
         "Llamas": "CIN",
         "Giraffes": "CIN"
+      },
+      "picksRevealed": true,
+      "clockReport": null,
+      "deadline": "2026-12-26T18:00:00.000Z"
+    },
+    {
+      "id": "2026_16_WAS_MIN",
+      "home": "MIN",
+      "away": "WAS",
+      "kickoffISO": "2026-12-27T01:00Z",
+      "hasRealTime": true,
+      "status": "final",
+      "homeScore": 10,
+      "awayScore": 17,
+      "winner": "WAS",
+      "tie": false,
+      "picks": {
+        "Lobos": "MIN",
+        "Roughriders": "MIN",
+        "Maniacs": "MIN",
+        "Critters": "MIN",
+        "Chickens": "MIN",
+        "Ferraris": "MIN",
+        "Llamas": "MIN",
+        "Giraffes": "MIN"
       },
       "picksRevealed": true,
       "clockReport": null,

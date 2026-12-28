@@ -2,6 +2,31 @@
   "week": 16,
   "games": [
     {
+      "id": "2026_16_JAX_DAL",
+      "home": "DAL",
+      "away": "JAX",
+      "kickoffISO": "2026-12-28T01:20Z",
+      "hasRealTime": true,
+      "status": "in_progress",
+      "homeScore": 0,
+      "awayScore": 0,
+      "winner": null,
+      "tie": false,
+      "picks": {
+        "Lobos": "JAX",
+        "Roughriders": "JAX",
+        "Maniacs": "JAX",
+        "Critters": "DAL",
+        "Chickens": "DAL",
+        "Ferraris": "JAX",
+        "Llamas": "JAX",
+        "Giraffes": "JAX"
+      },
+      "picksRevealed": true,
+      "clockReport": "12:13 - 1st",
+      "deadline": "2026-12-26T18:00:00.000Z"
+    },
+    {
       "id": "2026_16_TB_ATL",
       "home": "ATL",
       "away": "TB",
@@ -199,31 +224,6 @@
       },
       "picksRevealed": true,
       "clockReport": null,
-      "deadline": "2026-12-26T18:00:00.000Z"
-    },
-    {
-      "id": "2026_16_JAX_DAL",
-      "home": "DAL",
-      "away": "JAX",
-      "kickoffISO": "2026-12-28T01:20Z",
-      "hasRealTime": true,
-      "status": "in_progress",
-      "homeScore": 0,
-      "awayScore": 0,
-      "winner": null,
-      "tie": false,
-      "picks": {
-        "Lobos": "JAX",
-        "Roughriders": "JAX",
-        "Maniacs": "JAX",
-        "Critters": "DAL",
-        "Chickens": "DAL",
-        "Ferraris": "JAX",
-        "Llamas": "JAX",
-        "Giraffes": "JAX"
-      },
-      "picksRevealed": true,
-      "clockReport": "12:13 - 1st",
       "deadline": "2026-12-26T18:00:00.000Z"
     },
     {

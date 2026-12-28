@@ -7,10 +7,10 @@
       "away": "JAX",
       "kickoffISO": "2026-12-28T01:20Z",
       "hasRealTime": true,
-      "status": "in_progress",
+      "status": "final",
       "homeScore": 24,
       "awayScore": 30,
-      "winner": null,
+      "winner": "JAX",
       "tie": false,
       "picks": {
         "Lobos": "JAX",
@@ -23,7 +23,7 @@
         "Giraffes": "JAX"
       },
       "picksRevealed": true,
-      "clockReport": "0:32 - 4th",
+      "clockReport": null,
       "deadline": "2026-12-26T18:00:00.000Z"
     },
     {

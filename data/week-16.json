@@ -2,31 +2,6 @@
   "week": 16,
   "games": [
     {
-      "id": "2026_16_TEN_LV",
-      "home": "LV",
-      "away": "TEN",
-      "kickoffISO": "2026-12-27T21:05Z",
-      "hasRealTime": true,
-      "status": "final",
-      "homeScore": 16,
-      "awayScore": 10,
-      "winner": "LV",
-      "tie": false,
-      "picks": {
-        "Lobos": "TEN",
-        "Roughriders": "TEN",
-        "Maniacs": "LV",
-        "Critters": "LV",
-        "Chickens": "TEN",
-        "Ferraris": "TEN",
-        "Llamas": "TEN",
-        "Giraffes": "LV"
-      },
-      "picksRevealed": true,
-      "clockReport": null,
-      "deadline": "2026-12-26T18:00:00.000Z"
-    },
-    {
       "id": "2026_16_SF_KC",
       "home": "KC",
       "away": "SF",
@@ -196,6 +171,31 @@
         "Ferraris": "CLE",
         "Llamas": "BAL",
         "Giraffes": "CLE"
+      },
+      "picksRevealed": true,
+      "clockReport": null,
+      "deadline": "2026-12-26T18:00:00.000Z"
+    },
+    {
+      "id": "2026_16_TEN_LV",
+      "home": "LV",
+      "away": "TEN",
+      "kickoffISO": "2026-12-27T21:05Z",
+      "hasRealTime": true,
+      "status": "final",
+      "homeScore": 16,
+      "awayScore": 10,
+      "winner": "LV",
+      "tie": false,
+      "picks": {
+        "Lobos": "TEN",
+        "Roughriders": "TEN",
+        "Maniacs": "LV",
+        "Critters": "LV",
+        "Chickens": "TEN",
+        "Ferraris": "TEN",
+        "Llamas": "TEN",
+        "Giraffes": "LV"
       },
       "picksRevealed": true,
       "clockReport": null,

@@ -2,31 +2,6 @@
   "week": 16,
   "games": [
     {
-      "id": "2026_16_SF_KC",
-      "home": "KC",
-      "away": "SF",
-      "kickoffISO": "2026-12-27T21:25Z",
-      "hasRealTime": true,
-      "status": "final",
-      "homeScore": 20,
-      "awayScore": 9,
-      "winner": "KC",
-      "tie": false,
-      "picks": {
-        "Lobos": "KC",
-        "Roughriders": "SF",
-        "Maniacs": "KC",
-        "Critters": "KC",
-        "Chickens": "SF",
-        "Ferraris": "SF",
-        "Llamas": "SF",
-        "Giraffes": "SF"
-      },
-      "picksRevealed": true,
-      "clockReport": null,
-      "deadline": "2026-12-26T18:00:00.000Z"
-    },
-    {
       "id": "2026_16_TB_ATL",
       "home": "ATL",
       "away": "TB",
@@ -196,6 +171,31 @@
         "Ferraris": "TEN",
         "Llamas": "TEN",
         "Giraffes": "LV"
+      },
+      "picksRevealed": true,
+      "clockReport": null,
+      "deadline": "2026-12-26T18:00:00.000Z"
+    },
+    {
+      "id": "2026_16_SF_KC",
+      "home": "KC",
+      "away": "SF",
+      "kickoffISO": "2026-12-27T21:25Z",
+      "hasRealTime": true,
+      "status": "final",
+      "homeScore": 20,
+      "awayScore": 9,
+      "winner": "KC",
+      "tie": false,
+      "picks": {
+        "Lobos": "KC",
+        "Roughriders": "SF",
+        "Maniacs": "KC",
+        "Critters": "KC",
+        "Chickens": "SF",
+        "Ferraris": "SF",
+        "Llamas": "SF",
+        "Giraffes": "SF"
       },
       "picksRevealed": true,
       "clockReport": null,

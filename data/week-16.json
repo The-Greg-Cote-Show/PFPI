@@ -7,10 +7,10 @@
       "away": "TEN",
       "kickoffISO": "2026-12-27T21:05Z",
       "hasRealTime": true,
-      "status": "in_progress",
+      "status": "final",
       "homeScore": 16,
       "awayScore": 10,
-      "winner": null,
+      "winner": "LV",
       "tie": false,
       "picks": {
         "Lobos": "TEN",
@@ -23,7 +23,7 @@
         "Giraffes": "LV"
       },
       "picksRevealed": true,
-      "clockReport": "1:20 - 4th",
+      "clockReport": null,
       "deadline": "2026-12-26T18:00:00.000Z"
     },
     {
@@ -48,7 +48,7 @@
         "Giraffes": "SF"
       },
       "picksRevealed": true,
-      "clockReport": "3:40 - 4th",
+      "clockReport": "3:32 - 4th",
       "deadline": "2026-12-26T18:00:00.000Z"
     },
     {

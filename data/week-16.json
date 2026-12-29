@@ -2,31 +2,6 @@
   "week": 16,
   "games": [
     {
-      "id": "2026_16_NYG_DET",
-      "home": "DET",
-      "away": "NYG",
-      "kickoffISO": "2026-12-29T01:15Z",
-      "hasRealTime": true,
-      "status": "final",
-      "homeScore": 17,
-      "awayScore": 10,
-      "winner": "DET",
-      "tie": false,
-      "picks": {
-        "Lobos": "DET",
-        "Roughriders": "DET",
-        "Maniacs": "DET",
-        "Critters": "DET",
-        "Chickens": "DET",
-        "Ferraris": "DET",
-        "Llamas": "DET",
-        "Giraffes": "DET"
-      },
-      "picksRevealed": true,
-      "clockReport": null,
-      "deadline": "2026-12-26T18:00:00.000Z"
-    },
-    {
       "id": "2026_16_HOU_PHI",
       "home": "PHI",
       "away": "HOU",
@@ -396,6 +371,31 @@
         "Ferraris": "JAX",
         "Llamas": "JAX",
         "Giraffes": "JAX"
+      },
+      "picksRevealed": true,
+      "clockReport": null,
+      "deadline": "2026-12-26T18:00:00.000Z"
+    },
+    {
+      "id": "2026_16_NYG_DET",
+      "home": "DET",
+      "away": "NYG",
+      "kickoffISO": "2026-12-29T01:15Z",
+      "hasRealTime": true,
+      "status": "final",
+      "homeScore": 17,
+      "awayScore": 10,
+      "winner": "DET",
+      "tie": false,
+      "picks": {
+        "Lobos": "DET",
+        "Roughriders": "DET",
+        "Maniacs": "DET",
+        "Critters": "DET",
+        "Chickens": "DET",
+        "Ferraris": "DET",
+        "Llamas": "DET",
+        "Giraffes": "DET"
       },
       "picksRevealed": true,
       "clockReport": null,

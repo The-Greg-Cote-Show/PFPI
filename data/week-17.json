@@ -8,7 +8,7 @@
       "kickoffISO": "2027-01-01T01:15Z",
       "hasRealTime": true,
       "status": "in_progress",
-      "homeScore": 23,
+      "homeScore": 30,
       "awayScore": 30,
       "winner": null,
       "tie": false,
@@ -23,7 +23,7 @@
         "Giraffes": "CIN"
       },
       "picksRevealed": true,
-      "clockReport": "3:47 - 4th",
+      "clockReport": "3:00 - 4th",
       "deadline": "2026-12-31T23:15:00.000Z"
     },
     {

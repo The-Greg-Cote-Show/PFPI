@@ -9,7 +9,7 @@
       "hasRealTime": true,
       "status": "in_progress",
       "homeScore": 23,
-      "awayScore": 27,
+      "awayScore": 30,
       "winner": null,
       "tie": false,
       "picks": {
@@ -23,7 +23,7 @@
         "Giraffes": "CIN"
       },
       "picksRevealed": true,
-      "clockReport": "6:24 - 4th",
+      "clockReport": "5:32 - 4th",
       "deadline": "2026-12-31T23:15:00.000Z"
     },
     {
